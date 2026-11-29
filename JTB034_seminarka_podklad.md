@@ -221,3 +221,7 @@ Plné údaje všech položek: `JTB034_bibliografie_overeno.md`.
 ---
 
 *Log AI (JTB034): 15. 10. 2026. Na žádost Barbory („vzít tohle a přepracovat to tak, abych už nic moc dalšího nemusela číst") Claude sestavil podklad ze čtyř souborů z 10.–13. 9. a Kubátových pokynů. **Claudovy jsou:** rozpočet znaků po kapitolách, výběr toho, co číst a co ne, pořadí psaní, varianta B výzkumné otázky (spojení zjištění z kap. 3 knihy s nálezem IJHP 2025) a doporučení varianty A. Páteř, téma, tři kotvy, výběr osmnácti položek a varianta A vycházejí z rozhodnutí Barbory z 10. 9. Nález IJHP 2025 i „opak na Západě" nejsou ověřené v pramenech. Text práce Claude nepsal.*
+
+---
+
+*29. 11. 2026: Na pokyn Barbory Claude založil Google Doc „JTB034 Malá seminární práce – Stuchlá-Ruokonen" (`1_6HEjr6Q8vrYNdFrBBt-AVtVAFHxpZNDNLAGQ6TDoL4`, Můj disk): hlavička, název = téma z 10. 9., prázdné nadpisy 1.–5., Seznam literatury, Abstract, Keywords, Prohlášení o použití AI; A4, TNR 12, řádkování 1,5. Text je prázdný, píše Barbora. Začíná se deskriptivní kapitolou. Pozor na Kubátovo pravidlo z 2. 10.: citace v češtině, přeložené (články jsou anglicky).*
