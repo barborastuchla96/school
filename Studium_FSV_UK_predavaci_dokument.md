@@ -482,3 +482,4 @@ Tím je zodpovězena otázka 3 („co přesně znamená interpretace"). **🛑 I
 
 - **Odevzdávání (rozhodnutí Barbory 11. 11. 2026):** všechny práce odevzdávat jako **PDF**. PDF exportovat z Google Docs až ve chvíli skutečného odevzdání konkrétní práce, ne dopředu.
 - **„Otázky na Smetanu mají jít mailem dřív“ (17. 11.):** Claude to Barboře zopakoval podle zastaralého řádku v `PREHLED.md`, ačkoli v `JTB036_stav.md` je od 15. 10. její rozhodnutí, že se Smetanovi nic neposílá. Řádek v přehledu opraven 19. 11.
+- **Barbořiny poznámky ke třem článkům JTB034 (15.–16. 10.) nejsou uložené v původním znění (zjištěno 29. 11.).** V souborech `JTB034_IJHP2025_poznamky.md`, `JTB034_HS2021_poznamky.md` a `JTB034_CHA2020_poznamky.md` je jen Claudovo ověření (citace se stránkami, opravená čísla, parafráze silnější než text), ne její text. Porušení pravidla „co Barbora vloží, se týž den přepíše do souboru". Nedohledáno ani v přepisu současné session, ani na Drivu.
