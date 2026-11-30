@@ -254,3 +254,5 @@ Plné údaje všech položek: `JTB034_bibliografie_overeno.md`.
 - Analýza ověřena: s. 28–29/354 ✅, s. 352, 365 ✅, HS s. 1314 ✅, IJHP s. 365–366 norma, s. 366 dva faktory ✅, s. 350 ✅, HS s. 1296 ✅, IJHP s. 351, 360, 364–365 ✅, CHA s. 32–33 („only a virtual form of security") ✅. Neopakuje deskripci, verdikt hypotézy na konci.
 - Závěr: shrnutí, verdikt (spíše podpořena s omezením), žádné nové otázky, kratší než úvod ✅.
 - Zbývá: Abstract EN (¼–½ str.), Keywords EN, prohlášení o AI; dvě drobnosti z teorie (zdroj forem transferů; stránka definice nepřímé reciprocity).
+- 30. 11.: Barbora doplnila zdroj k formám transferů (HS 2021, s. 1302) ✅, přeformulovala větu o nepřímé reciprocitě („tento mechanismus popisují", s. 1314) ✅, napsala Abstract (≈ 900 zn., odpovídá textu: otázka, metoda, zjištění, omezení) a Keywords (5). Stále 9 stran. Zbývá prohlášení o AI.
+- Claudův podíl na formulacích (pro prohlášení): hypotéza 16. 10. (dvě slova), úvod 30. 11. (věta o privatizaci), deskripce 30. 11. (věta o předávání majetku, stránky CHA); kostra dokumentu, seznam literatury, kurzívy.
