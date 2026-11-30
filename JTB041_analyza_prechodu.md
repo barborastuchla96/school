@@ -10,3 +10,10 @@
 
 ## Stav
 - 30. 11.: nic napsaného ani vybraného; země zatím nezvolená.
+
+## 30. 11.: rozhodnutí Barbory: **Polsko**
+- Důvod (Barbora): Szobiho bod 3 (vyjednávání s KS) je u Polska nejbohatší; otázka „Jak se podařilo přejít k demokracii prostřednictvím kompromisu s představiteli dosavadního režimu?"; využít Huntingtona.
+- Tři mezníky (Barbora): kulatý stůl (únor–duben 1989); polosvobodné volby (červen 1989; opozice jen o 35 % křesel v Sejmu, Senát svobodný); vláda Mazowieckého (srpen–září 1989) a reformy. První plně svobodné parlamentní volby 1991.
+- ⚠ Claude: fakta souhlasí s obecně známým stavem, ale v práci je potřeba je citovat ze zdroje, který Barbora uvidí.
+- ⚠ Huntington: typologie *transformation / replacement / transplacement* a polský kulatý stůl **nejsou v článku z Journal of Democracy** (ověřeno při rozboru, `JTB041_Huntington_poznamky.md`), jen v knize *The Third Wave* (1991). Z článku lze použít: Polsko a Maďarsko ve třetí vlně (s. 13), proměna uvnitř elit předchází přechodu (s. 21), a vlastní kritiku z rozboru (Solidarita jako tlak zdola).
+- Szobiho body 4 a 5 jsou u Polska nejednoznačné: „první svobodné volby" = červen 1989 (polosvobodné, Senát svobodný) × říjen 1991 (plně svobodné); „první demokratická vláda" = Mazowiecki (první nekomunistický premiér, ale vzešlý z polosvobodného Sejmu). V práci výslovně vyjasnit.
