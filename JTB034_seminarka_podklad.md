@@ -247,3 +247,10 @@ Plné údaje všech položek: `JTB034_bibliografie_overeno.md`.
 - ≈ 2 900 zn. Ověřeno: super-homeownership CHA s. 29–30 ✅; dvě fáze, koncepční/institucionální závislost, privatizace jako tlumič (s. 28–29) ✅; čtyři pasti (s. 30–32) ✅; transfery jako mechanismus (s. 33; článek „the main mechanism", Barbora „jeden z hlavních", slabší = v pořádku); Západ IJHP s. 350 ✅; rodiče s nižšími příjmy s. 352 ✅; wealth equaliser s. 364–365 ✅; „ideological fuel" HS s. 1314 ✅; vyloučení s. 1296 ✅.
 - Připomínky: (1) výčet forem transferů (dar, příspěvek, darování, dědictví) bez opory v literatuře – Kubát chce vymezení „podle odborné literatury"; (2) definice nepřímé reciprocity odkazuje na s. 1314, kde je zjištění (předchozí transfer motivuje), ne definice pojmu – Barbora ověří, kde článek pojem vymezuje (teoretická část, nejspíš kolem s. 1296–1297; Claude stránku neověřil); (3) *super-homeownership* kurzívou jen v teorii, v úvodu a deskripci ne → sjednotit.
 - Rozsah dosud ≈ 10 700 zn. ≈ 6 str.; zbývá analýza, závěr, bibliografie, abstrakt na ≈ 4 str.
+- 30. 11.: *super-homeownership* kurzívou ve všech 4 výskytech v úvodu a deskripci (na pokyn Barbory); v seznamu literatury ponecháno (součást názvu).
+
+## 30. 11.: analytická kapitola a závěr (Barbora)
+- Rozsah z PDF exportu: úvod 4 087 zn., teorie 2 795, deskripce 3 759, analýza 4 093, závěr 1 471, literatura 775; celkem 16 980 zn.; **9 stran A4** i s hlavičkou, zatím bez abstraktu a prohlášení. Po doplnění ≈ 9,5–10 stran (limit „5 až 10 stran, max").
+- Analýza ověřena: s. 28–29/354 ✅, s. 352, 365 ✅, HS s. 1314 ✅, IJHP s. 365–366 norma, s. 366 dva faktory ✅, s. 350 ✅, HS s. 1296 ✅, IJHP s. 351, 360, 364–365 ✅, CHA s. 32–33 („only a virtual form of security") ✅. Neopakuje deskripci, verdikt hypotézy na konci.
+- Závěr: shrnutí, verdikt (spíše podpořena s omezením), žádné nové otázky, kratší než úvod ✅.
+- Zbývá: Abstract EN (¼–½ str.), Keywords EN, prohlášení o AI; dvě drobnosti z teorie (zdroj forem transferů; stránka definice nepřímé reciprocity).
