@@ -235,3 +235,9 @@ Plné údaje všech položek: `JTB034_bibliografie_overeno.md`.
 - ⚠ „domácnosti, které by si je za současných tržních podmínek nemusely dovolit" v pramenech není (CHA: „giveaway prices", IJHP s. 354: privatizace sedícím nájemníkům) → Barbořin výklad, silnější než zdroj.
 - ⚠ V dokumentu po úpravě zůstal jen úvod: zmizely nadpisy 2.–5., Seznam literatury (vložený 29. 11.), Abstract, Keywords, Prohlášení.
 - 30. 11. (na pokyn Barbory): vráceny nadpisy 2.–5., Seznam literatury, Abstract, Keywords, Prohlášení; seznam literatury přepsán do tvaru autor–rok (Chicago author-date), aby seděl k citacím v úvodu. Úvod beze změny. Ověřeno přečtením dokumentu.
+- 30. 11. (na pokyn Barbory) úvod: „kdy se vlastníky nemovitostí staly také domácnosti, které by si je za současných tržních podmínek nemusely dovolit" → „kdy byty za symbolické ceny získali jejich dosavadní nájemníci" (CHA s. 29 „giveaway prices", IJHP s. 354).
+
+## 30. 11.: deskriptivní kapitola (Barbora)
+- ≈ 3 700 zn. (≈ 2 strany). Ověřeno: CzHPS 2016, 4 631 dětí z 2 406 domácností, 44 % (HS s. 1302–1304) ✅; 33/53/35 % (s. 1302) ✅; Model 4 (s. 1307–1308, 1314) ✅; velikost transferu (s. 1310–1311, 1314) ✅; EU-SILC 2008–2018, 18–35, ekonomicky aktivní, hlavní bydlení, nájemníci nula (IJHP s. 351, 355–356, 360, 362) ✅; nečekaný výsledek (s. 355, 364–365) ✅.
+- ⚠ odst. 1: táž věta „…které by si … za běžnou tržní cenu nemusely dovolit" jako dřív v úvodu (v pramenech není); „(2020, s. 28–30) … rodinné majetkové převody důležité místo" → transfery jsou v CHA na s. 32–33 („trap of within-family financial transfers", „main mechanism", „keeps super-homeownership alive").
+- Rozsah dosud ≈ 7 800 zn. (úvod + deskripce) ≈ 4,3 str.; na teorii, analýzu, závěr, bibliografii a abstrakt zbývá ≈ 5,7 str.
