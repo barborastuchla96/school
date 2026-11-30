@@ -234,3 +234,4 @@ Plné údaje všech položek: `JTB034_bibliografie_overeno.md`.
 - Ověřeno: super-homeownership CHA s. 29 ✅; privatizace CHA s. 28–29, IJHP s. 354 ✅; Západ IJHP s. 350 ✅; opačný účinek s. 364–365 ✅.
 - ⚠ „domácnosti, které by si je za současných tržních podmínek nemusely dovolit" v pramenech není (CHA: „giveaway prices", IJHP s. 354: privatizace sedícím nájemníkům) → Barbořin výklad, silnější než zdroj.
 - ⚠ V dokumentu po úpravě zůstal jen úvod: zmizely nadpisy 2.–5., Seznam literatury (vložený 29. 11.), Abstract, Keywords, Prohlášení.
+- 30. 11. (na pokyn Barbory): vráceny nadpisy 2.–5., Seznam literatury, Abstract, Keywords, Prohlášení; seznam literatury přepsán do tvaru autor–rok (Chicago author-date), aby seděl k citacím v úvodu. Úvod beze změny. Ověřeno přečtením dokumentu.
