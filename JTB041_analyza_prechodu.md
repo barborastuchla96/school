@@ -24,3 +24,4 @@
 - **Friedl, Jurek, Řezník, Wihoda. *Dějiny Polska*.** NLN 2017 (Dějiny států), 690 s., ISBN 978-80-7422-306-8; 20. stol. psal Friedl. Pokrytí roku 1989 neověřeno.
 - **Vykoukal, Litera, Tejchman. *Východ. Vznik, vývoj a rozpad sovětského bloku 1944–1989*.** Libri 2000. (Litera je spoluautor.) Pokrytí Polska 1989 neověřeno.
 - Castle, *Triggering Communism's Collapse* (Rowman & Littlefield 2003): o kulatém stolu; recenze píše, že přidává málo nového. Volitelné.
+- 30. 11.: stažení Haydenové přes WebFetch selhalo (2× timeout 60 s). Podle pravidla se neobchází; Barbora stáhne sama v prohlížeči a nahraje.
