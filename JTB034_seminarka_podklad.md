@@ -228,3 +228,9 @@ Plné údaje všech položek: `JTB034_bibliografie_overeno.md`.
 *29. 11.: Na pokyn Barbory („proč nejsou tyhle hotové věci v tom docu“) Claude vložil do 1. Úvod její výzkumnou otázku a hypotézu (3. verze) ze 16. 10., doslova, s tučným štítkem „pracovní znění“. Claude to měl udělat rovnou při zakládání dokumentu.*
 *29. 11.: Na pokyn Barbory vložen do dokumentu Seznam literatury se třemi přečtenými články (norma IMS / Chicago, DOI, časopisy kurzívou, abecedně a chronologicky). Barbořiny původní poznámky ke článkům (15.–16. 10.) nejsou uložené, jen Claudovo ověření; zapsáno jako chyba v předávacím dokumentu.*
 *30. 11.: Na pokyn Barbory Claude založil Google Doc „JTB034 podklady – tři články (Lux, Sunega)“ (`1_nb91WCW0lojX-A_uYB9nTSOYS5c1NERL_LSms0Pc78`, Můj disk) z obsahu tří ověřovacích souborů. První pokus (`1S6HAZ…`) měl rozbité seznamy a značky, vyhozen do koše. Barbořiny původní poznámky má podle ní v cloudu (nový počítač); až je pošle, uložit.*
+
+## 30. 11.: úvod (Barbora)
+- ≈ 4 130 zn. (≈ 2,3 strany; plán 2 strany). Obsahuje všech 7 částí podle Kubáta. Citace autor–rok v závorkách (ne poznámky pod čarou) → bibliografie pak ve tvaru autor–rok, důsledně.
+- Ověřeno: super-homeownership CHA s. 29 ✅; privatizace CHA s. 28–29, IJHP s. 354 ✅; Západ IJHP s. 350 ✅; opačný účinek s. 364–365 ✅.
+- ⚠ „domácnosti, které by si je za současných tržních podmínek nemusely dovolit" v pramenech není (CHA: „giveaway prices", IJHP s. 354: privatizace sedícím nájemníkům) → Barbořin výklad, silnější než zdroj.
+- ⚠ V dokumentu po úpravě zůstal jen úvod: zmizely nadpisy 2.–5., Seznam literatury (vložený 29. 11.), Abstract, Keywords, Prohlášení.
