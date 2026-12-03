@@ -6,7 +6,7 @@
 ## Rozhodnutí
 
 **Recenzovaná publikace (5–7 NS):**
-LUX, Martin – MIKESZOVÁ, Martina (eds.): *Rodinná solidarita a trh bydlení.* Praha, Sociologický ústav AV ČR 2025, **186 s.** ISBN 978-80-7330-441-6 (tisk), 978-80-7330-442-3 (PDF).
+LUX, Martin – MIKESZOVÁ, Martina (eds.): *Rodinná solidarita a trh bydlení.* Praha, Sociologický ústav AV ČR 2026, **187 s.** ISBN 978-80-7330-441-6 (tisk) *(opraveno 3. 12. podle tiráže; dříve chybně 2025, 186 s.)*, 978-80-7330-442-3 (PDF).
 Další autoři kapitol: Petr Sunega, Petr Kodenko Kubala. Volně: `https://www.soc.cas.cz/images/files/22971/lux-mikeszova-rodinnasolidaritaatrhbydleni-web.pdf`
 
 **Téma malé seminární práce (10–15 NS):**
