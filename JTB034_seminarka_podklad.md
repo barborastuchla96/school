@@ -267,3 +267,5 @@ Plné údaje všech položek: `JTB034_bibliografie_overeno.md`.
 - 3. 12. (na pokyn Barbory): prohlášení „od září do prosince 2026“.
 - 3. 12.: na žádost Barbory vyexportováno PDF (9 stran A4, jen TNR, poslední opravy i prohlášení „do prosince“ v něm). Zatím neodevzdáno.
 - 3. 12. večer: Barbora smazala větu „Údaj je proto třeba číst opatrně: …“ v deskripci; jinak beze změny. PDF vyexportováno znovu (9 stran A4).
+
+**3. 12. 2026: ODEVZDÁNO** (Moodle 2, podle Barbory). PDF v `odevzdano/`.
