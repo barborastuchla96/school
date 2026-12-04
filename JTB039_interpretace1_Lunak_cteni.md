@@ -189,3 +189,9 @@ Na přání Barbory (mechanické úpravy, text beze změny):
 - „Prohlášení o použití AI“: z nadpisu 2. úrovně na tučný běžný text 13 pt (jako u Lernera).
 - Ponechány 4 obsahové poznámky, přepíše je Barbora: „Ibid., 73–74, pozn. 58 a 59.“; „Ibid., 379–385 (poznámkový aparát ke II. bloku).“; Leffler (A Preponderance of Power, Diplomatic History; Západ, 379–385); „Ibid., 74, pozn. 59.“
 - Otevřené: období v prohlášení končí 28. 11., dnešní úpravy jsou po něm.
+- Doplněk 4. 12. (Barbora: „normálně podle těch návrhů“): zbylé 4 poznámky převedeny do textu:
+  - „(Luňákova pozn. 58)“ → „(Luňákova pozn. 58, s. 73)“; „(Luňákova pozn. 59)“ → „(Luňákova pozn. 59, s. 74)“ (2×, v Kritickém zhodnocení a v části 4);
+  - „…zprostředkované pohledy (s. 379–385).“;
+  - „…Lefflera, jehož monografii *A Preponderance of Power* (1992) sám cituje (s. 379–385).“
+  - Prohlášení o AI: období „23. 9. – 4. 12. 2026“.
+  - Dokument teď nemá žádné poznámky pod čarou ani Seznam literatury; formát odpovídá Lernerovi.
