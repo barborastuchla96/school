@@ -178,3 +178,14 @@ Nový Google Doc „JTB039 Interpretace 1 – Luňák – Stuchlá (k odevzdán�
 
 ## 28. 11. 2026
 Barbora přepsala odstavce o pramenech, o veřejnosti a krok 3 (5,08 NS). Na její pokyn Claude doplnil podmět („Luňák na jednání z února 1947…“) a posunul období v prohlášení na „23. 9. – 28. 11. 2026“ (kontrola úprav s Claudem 28. 11.).
+
+## 4. 12. 2026 – sjednocení formátu s Lernerem (podle Lernera)
+
+Na přání Barbory (mechanické úpravy, text beze změny):
+- Nadpis „Pojetí containmentu v Luňákově Západu (s. 67–74)“ → „Interpretace odborného textu“ (H1 16 pt, TNR).
+- Pod nadpis vložen bibliografický řádek ve stylu Lernera: **LUŇÁK, Petr:** *Západ. Spojené státy a Západní Evropa ve studené válce*. Praha: Libri, 1997, s. 67–74.
+- Smazán „Seznam literatury“.
+- 9 poznámek typu Ibid. převedeno na závorky: (s. 67) ×2, (s. 72) ×3, (s. 73), (s. 74) ×3.
+- „Prohlášení o použití AI“: z nadpisu 2. úrovně na tučný běžný text 13 pt (jako u Lernera).
+- Ponechány 4 obsahové poznámky, přepíše je Barbora: „Ibid., 73–74, pozn. 58 a 59.“; „Ibid., 379–385 (poznámkový aparát ke II. bloku).“; Leffler (A Preponderance of Power, Diplomatic History; Západ, 379–385); „Ibid., 74, pozn. 59.“
+- Otevřené: období v prohlášení končí 28. 11., dnešní úpravy jsou po něm.
