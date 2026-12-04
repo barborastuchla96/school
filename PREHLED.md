@@ -15,13 +15,13 @@
 | **15. 11., 23:59** | **rozbor textu**, min. 5 NS, Moodle 2 | JTB041 | ✅✅ **ODEVZDÁNO 12. 11. 2026** (Moodle 2 / Turnitin, PDF v `odevzdano/`) |
 | **27. 11.** | blok Smetana (datum potvrdila Barbora 15. 10.; karta ho neuvádí) | JTB036 | ✅ proběhl; podle spolužáků nic nového, platí SIS |
 | **13. 12., 24:00** | **recenze** Lux – Mikeszová, Moodle2 | JTB034 | ✅✅ **ODEVZDÁNO 3. 12. 2026** (Moodle 2, PDF v `odevzdano/`) |
-| **15. 12.** | **interpretace 1** (Luňák), 5 NS, mailem jmb504@seznam.cz | JTB039 | ✅ hotová; 4. 12. formát sjednocen s Lernerem (závorky, bez pozn.), PDF v `odevzdano/`; ⬜ odeslat mailem (Barbora) |
-| **15. 12.** | **interpretace 2** (Lerner), 5 NS, mailem jmb504@seznam.cz | JTB039 | ✅ hotová; PDF 4. 12. v `odevzdano/`; ⬜ odeslat mailem (Barbora) |
+| **15. 12.** | **interpretace 1** (Luňák), 5 NS, mailem jmb504@seznam.cz | JTB039 | ✅ **ODESLÁNO 4. 12.** mailem Literovi (PDF v `odevzdano/`) |
+| **15. 12.** | **interpretace 2** (Lerner), 5 NS, mailem jmb504@seznam.cz | JTB039 | ✅ **ODESLÁNO 4. 12.** mailem Literovi (PDF v `odevzdano/`) |
 | **27. 12., 23:59** | **analýza demokratického přechodu**, min. 7 NS, Moodle 2 | JTB041 | ⬜ nezačatá |
 | **6. 1., 13. 1. nebo 27. 1., 23:59** | **úvaha o tisku** 7–10 NS + **recenze** 3–4 NS, jeden soubor, Moodle | JTB036 | ✅ hotovo 10. 11.: složený soubor zformátovaný, prohlášení vyplněné, rozsah v limitu; blok 27. 11. nic nezměnil |
 | **10. 1., 24:00** | **komparativní studie**, 10–15 NS včetně aparátu, Moodle2 | JTB035 | ✅ **hotová 20. 11.** (Google Doc „JTB035 Komparativní studie … (k odevzdání)“ ve složce „hotové práce“, 14,97 NS vč. aparátu, 38 pozn., prohlášení vyplněno); neodevzdáno |
 | **10. 1., 24:00** | **malá seminární práce**, Moodle2 | JTB034 | ✅✅ **ODEVZDÁNO 3. 12. 2026** (Moodle 2, PDF v `odevzdano/`) |
-| **10. 1.** | **seminární práce**, 15 NS s poznámkovým aparátem | JTB039 | ✅ hotová 10. 11. (Google Doc ve složce „hotové práce“, 18,2 NS, 78 pozn.); neodevzdáno |
+| **10. 1.** | **seminární práce**, 15 NS s poznámkovým aparátem | JTB039 | ✅ hotová 10. 11. (Google Doc ve složce „hotové práce“, 18,2 NS, 78 pozn.); neodevzdáno; Barbora 4. 12.: pošle zvlášť (ne s interpretacemi); Irmanová nezapracovaná, volitelné |
 | **15. 1., 17:00** | **test**, Moodle 2 | JTB041 | |
 | **leden–únor** | **test** (datum zatím neznámé) | JTB039 | |
 | **17. 2.** | opravný termín, jen po F | JTB036 | |
