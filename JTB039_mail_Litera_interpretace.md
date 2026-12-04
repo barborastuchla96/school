@@ -26,3 +26,5 @@
 >
 > Barbora Stuchlá-Ruokonen
 > 1. ročník, Teritoriální studia (distanční forma), FSV UK
+
+- 4. 12.: Barbora se přihlásila do školního mailu (Google, 50121202@fsv.cuni.cz). Texty dočetla („ano“), PDF vyexportována 4. 12. do `odevzdano/` a zkontrolována: obě 5 stran A4, jen Times New Roman, žádné poznámky pod čarou, prohlášení do 4. 12. ⬜ Odeslání: Barbora.
