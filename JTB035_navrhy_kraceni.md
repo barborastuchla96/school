@@ -85,3 +85,16 @@ Finské citace: v textu zůstala jediná („jokaisen puolueen kädenjäljen tul
 
 **20. 11. 2026: HOTOVO.** Barbora potvrdila jako hotovou. Doc `1Cn8862yIhoBsUL6M95NO42yInlSlHyjr8gWXWXTRZjc`, 14,97 NS bez hlavičky a prohlášení, 38 poznámek, prohlášení o AI „od září do 20. listopadu 2026“ (Claude a ChatGPT). Odevzdat jako PDF až při odevzdání, termín 10. 1. 2027 (Moodle2). Pokud se bude cokoli s Claudem měnit později, posunout datum v prohlášení.
 - 20. 11.: Doc přesunut z Můj disk do složky „ZS 2026-27 – hotové práce“ (na pokyn Barbory).
+
+## 4. 12. 2026: vývoj po uzavření okna (veřejnoprávní média)
+
+Barbora: „beru SPD jen do září, ale s tím kontextem veřejnoprávních médií je pitomost se tím nezabývat dál a neokomentovat to“.
+
+**Ověřeno na psp.cz (historie tisku 231, stav k 4. 12. 2026, přes WebFetch; diakritika na stránce poškozená, data přesná):**
+- vládní návrh předložen 19. 6. 2026 (zástupce navrhovatele ministr kultury), org. výbor 24. 6. 2026;
+- **1. čtení proběhlo 24. 10. 2026 na 34. schůzi**, přikázáno výborům usnesením č. 349 (https://www.psp.cz/sqw/text/tiskt.sqw?o=10&v=US&ct=349);
+- výbor pro média a kulturu: usnesení č. 86 z 29. 10. 2026 (tisk 231/1), projednávání přerušil; další projednávání možné od 24. 12. 2026; na pozvánce výboru 10. 12. 2026.
+
+**Jen z médií, na psp.cz neověřeno:** přednostní projednání navrhl 23. 10. předseda klubu SPD Radim Fiala (fintag.cz 23. 10. 2026); jednání trvalo téměř 20 hodin, posun do dalšího čtení v sobotu ve 4.36 hlasy koalice (iportal24, newstream); Okamura „nejsem zloděj“ (blesk.cz). Před citací ověřit ve stenoprotokolu 34. schůze a v hlasování.
+
+**Claudův návrh (rozhodne a napíše Barbora):** okno neměnit (srovnatelnost s PS 2015–2016, limit 15 NS, text má 14,97 NS), doplnit 1–2 věty o vývoji po 15. 9. (4.3 bod 2 nebo Závěr) a stejný rozsah jinde škrtnout. Pozor: tisk se může do 10. 1. pohnout dál (výbor 10. 12.), formulovat „k datu odevzdání“ a před odevzdáním znovu ověřit. Po úpravě posunout období v prohlášení o AI.
