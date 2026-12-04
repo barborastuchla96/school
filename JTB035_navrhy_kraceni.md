@@ -98,3 +98,10 @@ Barbora: „beru SPD jen do září, ale s tím kontextem veřejnoprávních mé
 **Jen z médií, na psp.cz neověřeno:** přednostní projednání navrhl 23. 10. předseda klubu SPD Radim Fiala (fintag.cz 23. 10. 2026); jednání trvalo téměř 20 hodin, posun do dalšího čtení v sobotu ve 4.36 hlasy koalice (iportal24, newstream); Okamura „nejsem zloděj“ (blesk.cz). Před citací ověřit ve stenoprotokolu 34. schůze a v hlasování.
 
 **Claudův návrh (rozhodne a napíše Barbora):** okno neměnit (srovnatelnost s PS 2015–2016, limit 15 NS, text má 14,97 NS), doplnit 1–2 věty o vývoji po 15. 9. (4.3 bod 2 nebo Závěr) a stejný rozsah jinde škrtnout. Pozor: tisk se může do 10. 1. pohnout dál (výbor 10. 12.), formulovat „k datu odevzdání“ a před odevzdáním znovu ověřit. Po úpravě posunout období v prohlášení o AI.
+
+### 4. 12.: Fiala ve stenoprotokolu 34. schůze (WebFetch; diakritika na stránkách poškozená, citát rekonstruovaný, před citací ověřit na živé stránce)
+- **23. 10. 2026, 9.40, část 379:** Fiala: „Navrhuji předřadit bod číslo 34, sněmovní tisk číslo 231, jako první bod dnešního jednání.“ Bez zdůvodnění. https://www.psp.cz/eknih/2025ps/stenprot/034schuz/s034379.htm
+- Stejně navrhl jednat i v sobotu 24. 10. (hl. č. 241, přijato 80:43) a hlasovat i po 19., 21. a 24. hodině (hl. č. 242, přijato 82:43).
+- **Hlasování č. 255, 23. 10., 10.25: přijato**, pro 83, proti 59. ANO 64 pro, SPD 9 pro (6 omluveno), Motoristé 10 pro; ODS, STAN, Piráti, KDU-ČSL, TOP 09 proti. https://www.psp.cz/sqw/hlasy.sqw?G=88844
+- 1. čtení: začátek 23. 10. dopoledne (po hl. 255), úvod ministra kultury Oty Klempíře v 18.40 (část 420), konec 24. 10. kolem 4.50 (část 479: „tím ukončuji první čtení“). Přikázání garančnímu výboru pro média a kulturu: hl. č. 288 (pro 171, proti 1); přikázání dalším výborům zamítnuta (č. 289–302). Hlasování ve 4.36 stanoveno usnesením (hl. č. 277).
+- SPD a ČT/ČRo jmenovitě: jen faktická poznámka Jindřicha Rajchla 24. 10. ve 3.00 („…abyste si tu českou televizi koupili…“, část 468). Fiala ani Okamura v 1. čtení ČT/ČRo nejmenují (Okamura předsedal).
