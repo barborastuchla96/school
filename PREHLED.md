@@ -1,6 +1,6 @@
 # Přehled: zimní semestr 2026/2027
 
-*Stav aktualizován 20. 11. 2026 (dříve 10. 11. a 15. 10. 2026). Termíny, rozsahy a váhy jsou z karet SIS přepsaných 15. 10. (soubory `JTB0xx_karta_SIS_2026-10-15.md`). Stav jednotlivých prací je z předávacího dokumentu; ⚠ textové soubory prací v repozitáři nejsou, takže stav z nich ověřený není.*
+*Stav aktualizován 5. 12. 2026 (dříve 20. 11., 10. 11. a 15. 10. 2026). Termíny, rozsahy a váhy jsou z karet SIS přepsaných 15. 10. (soubory `JTB0xx_karta_SIS_2026-10-15.md`). Stav jednotlivých prací je z předávacího dokumentu; ⚠ textové soubory prací v repozitáři nejsou, takže stav z nich ověřený není.*
 
 ---
 
@@ -19,7 +19,7 @@
 | **15. 12.** | **interpretace 2** (Lerner), 5 NS, mailem jmb504@seznam.cz | JTB039 | ✅ **ODESLÁNO 4. 12.** mailem Literovi (PDF v `odevzdano/`) |
 | **27. 12., 23:59** | **analýza demokratického přechodu**, min. 7 NS, Moodle 2 | JTB041 | ⬜ nezačatá |
 | **6. 1., 13. 1. nebo 27. 1., 23:59** | **úvaha o tisku** 7–10 NS + **recenze** 3–4 NS, jeden soubor, Moodle | JTB036 | ✅ hotovo 10. 11.: složený soubor zformátovaný, prohlášení vyplněné, rozsah v limitu; blok 27. 11. nic nezměnil |
-| **10. 1., 24:00** | **komparativní studie**, 10–15 NS včetně aparátu, Moodle2 | JTB035 | ✅ **hotová 20. 11.** (Google Doc „JTB035 Komparativní studie … (k odevzdání)“ ve složce „hotové práce“, 14,97 NS vč. aparátu, 38 pozn., prohlášení vyplněno); neodevzdáno |
+| **10. 1., 24:00** | **komparativní studie**, 10–15 NS včetně aparátu, Moodle2 | JTB035 | ✅ **hotová 20. 11.** (Google Doc „JTB035 Komparativní studie … (k odevzdání)“ ve složce „hotové práce“, 14,97 NS vč. aparátu, 38 pozn., prohlášení vyplněno); neodevzdáno; ⬜ 4. 12.: doplnit odstavec o vývoji tisku 231 po 15. 9. (Fiala 23. 10., 1. čtení 24. 10.), škrtnout stejný rozsah, posunout prohlášení |
 | **10. 1., 24:00** | **malá seminární práce**, Moodle2 | JTB034 | ✅✅ **ODEVZDÁNO 3. 12. 2026** (Moodle 2, PDF v `odevzdano/`) |
 | **10. 1.** | **seminární práce**, 15 NS s poznámkovým aparátem | JTB039 | ✅ hotová 10. 11. (Google Doc ve složce „hotové práce“, 18,2 NS, 78 pozn.); neodevzdáno; Barbora 4. 12.: pošle zvlášť (ne s interpretacemi); Irmanová nezapracovaná, volitelné |
 | **15. 1., 17:00** | **test**, Moodle 2 | JTB041 | |
@@ -55,10 +55,10 @@ Všech pět předmětů má v SIS „Zk". **Samostatná zkouška mimo to, co je 
 
 - **JTB041 rozbor (Huntington):** ✅ odevzdáno 12. 11. 2026.
 - **JTB034 recenze a malá seminárka:** ✅ odevzdáno 3. 12. 2026. JTB034 tím uzavřený (čeká se na hodnocení).
-- **JTB039 interpretace 1:** ✅ hotová, jen odevzdat do 15. 12.
+- **JTB039 interpretace 1 a 2:** ✅ odeslány 4. 12.
 - **JTB036:** ✅ hotovo, odevzdat 6. 1. / 13. 1. / 27. 1.
 - **JTB039 seminární práce:** ✅ hotová 10. 11., jen odevzdat do 10. 1.
-- **JTB035 komparativní studie:** ✅ hotová 20. 11., jen odevzdat (PDF) do 10. 1.
+- **JTB035 komparativní studie:** 🔧 doplnit odstavec o vývoji po 15. 9. (podklady v `JTB035_navrhy_kraceni.md`), pak odevzdat (PDF) do 10. 1.
 - **Admin:** zapsat se na test JTB041 v SIS (test 15. 1.). ⚠ K 28. 11. termín v SIS ještě není vypsaný (Barbora); zkontrolovat znovu v prosinci.
 
 ## 5. Otevřené otázky
