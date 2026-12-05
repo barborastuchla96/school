@@ -117,3 +117,4 @@ Umístění: Závěr, za 1. odstavec (nebo konec 4.3, bod 2).
 - Rozsah: odstavec 638 znaků, poznámky 426, celkem ~1 064 znaků (+ seznam pramenů). Rezerva do 15 NS ~54 znaků → škrtnout ~1 050 znaků.
 - Kandidáti na škrt (počty znaků): 2.4 posl. odstavec celý 609 / jen 2 prostřední věty 275; metodologie „V práci se nezabývám…voličům“ 281; „Rozsah pramenů není…prosadily“ 267; závěr 1.–2. věta posl. odstavce 157 (překrývá se s novým odstavcem); celý posl. odstavec závěru 402; PS 2011 kontext 242.
 - ⚠ Prohlášení o AI: Claude navrhl znění odstavce → doplnit pravdivě (např. „k návrhu formulací“), rozhodne Barbora; období „od září do [den úpravy] 2026“.
+- 5. 12.: Barbora vybrala třetí variantu věty místo „nebyla zablokovaná“: „Podle mě ale naznačuje, že to, co k 15. září vypadalo jako nedokončená kompenzace typu 1, mohlo být jen jejím zpožděním. SPD i v této oblasti nakonec využila parlamentní nástroje, podobně jako u národní identity.“
