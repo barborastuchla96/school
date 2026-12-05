@@ -121,3 +121,18 @@ Umístění: Závěr, za 1. odstavec (nebo konec 4.3, bod 2).
 - 5. 12.: Barbora vložila odstavec do Závěru (za 1. odstavec, vlastní úpravy). Claude na její žádost vložil poznámky 39 (stenoprotokol 34. schůze č. 379 + hlasování č. 255) a 40 (historie tisku 231), TNR 10; opraveny překlepy „navrhl  23.“ (dvojitá mezera) a „ma“ → „má“. ⬜ Návrh: popsat tisk 231 v 4.3 bod 2; přesunout nový odstavec za odstavec „Za zajímavé považuji také…“; seznam pramenů doplnit (34. schůze, hlasování č. 255, historie tisku); pak škrty.
 - 5. 12. (Barbora „ano prosim“): v Závěru prohozeny odstavce (pořadí: shrnutí → „Za zajímavé…“ → „Po uzavření…“ → „Která strategie…“), sjednocen formát odstavce „Po uzavření…“ (měl pravý okraj 30 pt a jiné mezery); 4.3 bod 2: „K 15. září 2026 nebylo dokončeno první čtení vládního návrhu, který mění zákony o České televizi a Českém rozhlasu a ruší zákon o rozhlasových a televizních poplatcích (tisk 231).“; seznam pramenů + hlasování č. 255, tisk 231 historie, stenoprotokol 34. schůze (staženo 5. 12.).
 - **Rozsah po úpravách: 28 832 zn. = 16,02 NS** (text bez hlavičky a prohlášení, bez konců řádků, + 40 poznámek; stejná metoda jako 26 938 z 20. 11.). **Škrtnout ~1 830 zn.** (víc než odhad: seznam pramenů +475 a Barbořiny úpravy).
+
+## 5. 12. 2026: provedené škrty (Barbora vybrala c, d, f, zkrácené a, zkrácené b, h, i, j; e a g ponechat, a a b ne v plném rozsahu)
+
+- **a** (Metoda, typologie): odstavec zkrácen na „Typologii jsem rozpracovala ze strategií *logrolling* a *one foot in, one foot out*,¹ které autoři uvádějí jen jako příklady, nikoli jako ucelenou typologii, a doplnila ji o třetí typ.“ (kurzíva a poznámka zachovány; čárka před číslem poznámky)
+- **b** (Závěr): „Která strategie je dlouhodobě úspěšnější, z tohoto srovnání určit nelze, protože sleduji pouze počáteční fázi vládnutí. Výsledky nelze automaticky vztahovat na všechny strany radikální pravice.“
+- **c**: smazán odstavec „V práci se nezabývám tím, zda si strana dlouhodobě udržuje voliče…“ včetně jeho poznámky (dosavadní pozn. 12); poznámky se přečíslovaly, celkem 39.
+- **d**: smazán odstavec „Rozsah pramenů není pro oba případy stejný…“
+- **f** (literatura): tři samostatné položky z 5. 12. sloučeny do stávajících (hlasování 235 + 255; tisk 231 stav + historie; stenoprotokoly 5.–18. + 34. schůze).
+- **h**: z tabulky odstraněn řádek „Co to stranu stojí a v jakých odvětvích“ (tabulka má 5 řádků).
+- **i**: smazána věta „Stále ji ale může ovlivňovat v rámci koalice.“
+- **j**: smazána věta „Patnáctá poslankyně klubu nebyla přihlášena a nikdo nehlasoval proti ani se nezdržel.“ (poznámka za ní zůstává)
+
+**Rozsah po škrtech:** 26 902 znaků = 14,95 NS (limit 27 000; rezerva 98 znaků). Prohlášení o AI se do rozsahu nepočítá.
+
+**Zbývá:** prohlášení o AI (období „od září do 20. listopadu 2026“ posunout; zmínit, že návrh odstavce o vývoji po září připravil Claude a Barbora ho přepracovala); před odevzdáním ověřit stav tisku 231 (výbor 10. 12.).
