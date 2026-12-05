@@ -105,3 +105,15 @@ Barbora: „beru SPD jen do září, ale s tím kontextem veřejnoprávních mé
 - **Hlasování č. 255, 23. 10., 10.25: přijato**, pro 83, proti 59. ANO 64 pro, SPD 9 pro (6 omluveno), Motoristé 10 pro; ODS, STAN, Piráti, KDU-ČSL, TOP 09 proti. https://www.psp.cz/sqw/hlasy.sqw?G=88844
 - 1. čtení: začátek 23. 10. dopoledne (po hl. 255), úvod ministra kultury Oty Klempíře v 18.40 (část 420), konec 24. 10. kolem 4.50 (část 479: „tím ukončuji první čtení“). Přikázání garančnímu výboru pro média a kulturu: hl. č. 288 (pro 171, proti 1); přikázání dalším výborům zamítnuta (č. 289–302). Hlasování ve 4.36 stanoveno usnesením (hl. č. 277).
 - SPD a ČT/ČRo jmenovitě: jen faktická poznámka Jindřicha Rajchla 24. 10. ve 3.00 („…abyste si tu českou televizi koupili…“, část 468). Fiala ani Okamura v 1. čtení ČT/ČRo nejmenují (Okamura předsedal).
+
+### 5. 12.: návrh odstavce o vývoji po 15. 9. (Claude na žádost Barbory „nahodis mi nejaky navrh, ja to predelam“)
+Umístění: Závěr, za 1. odstavec (nebo konec 4.3, bod 2).
+
+> Po uzavření sledovaného období se situace v oblasti veřejnoprávních médií posunula. Předseda poslaneckého klubu SPD Radim Fiala 23. října 2026 navrhl předřadit tisk 231 jako první bod jednání a Sněmovna jeho návrh hlasy koalice přijala.[pozn. A] První čtení skončilo následující den a návrh byl přikázán výboru pro média a kulturu.[pozn. B] Do srovnání tento vývoj nezahrnuji, protože spadá mimo sledované období. Podle mě ale naznačuje, že kompenzace typu 1 nebyla u SPD zablokovaná, ale spíše jen opožděná, a že strana i v této oblasti nakonec využila parlamentní nástroje, podobně jako u národní identity. Zákon však k datu odevzdání práce přijat nebyl.
+
+- pozn. A: Poslanecká sněmovna Parlamentu ČR, stenografický protokol 34. schůze, část 379, 23. října 2026, https://www.psp.cz/eknih/2025ps/stenprot/034schuz/s034379.htm; hlasování č. 255 na 34. schůzi, 23. října 2026, https://www.psp.cz/sqw/hlasy.sqw?G=88844 (staženo 5. prosince 2026).
+- pozn. B: Poslanecká sněmovna Parlamentu ČR, sněmovní tisk 231, historie projednávání, https://www.psp.cz/sqw/historie.sqw?o=10&t=231 (staženo 5. prosince 2026).
+- Seznam pramenů: „Stenografické protokoly 5., 8., 15., 16. a 18. schůze … 13. ledna až 14. května 2026“ → doplnit 34. schůzi a 24. října 2026; přidat hlasování č. 255 a historii tisku 231.
+- Rozsah: odstavec 638 znaků, poznámky 426, celkem ~1 064 znaků (+ seznam pramenů). Rezerva do 15 NS ~54 znaků → škrtnout ~1 050 znaků.
+- Kandidáti na škrt (počty znaků): 2.4 posl. odstavec celý 609 / jen 2 prostřední věty 275; metodologie „V práci se nezabývám…voličům“ 281; „Rozsah pramenů není…prosadily“ 267; závěr 1.–2. věta posl. odstavce 157 (překrývá se s novým odstavcem); celý posl. odstavec závěru 402; PS 2011 kontext 242.
+- ⚠ Prohlášení o AI: Claude navrhl znění odstavce → doplnit pravdivě (např. „k návrhu formulací“), rozhodne Barbora; období „od září do [den úpravy] 2026“.

@@ -25,3 +25,10 @@ Teze seminárky: kolik vnějšího donucení bylo v červenci 1947 v každé zem
 ---
 
 *Log AI (JTB039): 25. 10. 2026. Barbora dohledala text v Krameriu AV ČR a nahrála screenshoty. Claude je přečetl a sestavil přehled; citace přepsány ze zvětšených screenshotů, před použitím ověřit v Krameriu.*
+
+## 5. 12. 2026: návrh dvou poznámek do seminárky (Barbora: „at ma litera radost“)
+Kap. 4, odstavec „Čtvrtým rozdílem…“ (pozn. 26 a 27 v Google Docu). Návrh od Clauda, Barbora upraví.
+- **pozn. 26 (nově):** Borhi, *Hungary in the Cold War*, 114. Podle Evy Irmanové zadržely sovětské vojenské orgány Kovácse „pod záštitou Spojenecké kontrolní komise“ poté, co jej Národní shromáždění odmítlo zbavit imunity; Eva Irmanová, „Vnitřní procesy maďarské sovětizace 1944–1949 (Několik poznámek)“, *Slovanský přehled* 100, č. 1 (2014): 60.
+- **pozn. 27 (nově, „Tamtéž“ nahradit, jinak by odkazovalo na Irmanovou):** Borhi, *Hungary in the Cold War*, 117–118. Irmanová mluví o Nagyově „pučistickým způsobem vynucené abdikaci“, k níž došlo „rovněž za spolupráce Spojenecké kontrolní komise“; Irmanová, „Vnitřní procesy“, 61.
+- **Seznam literatury** (abecedně mezi Borhi a Kramer): Irmanová, Eva. „Vnitřní procesy maďarské sovětizace 1944–1949 (Několik poznámek).“ *Slovanský přehled* 100, č. 1 (2014): 35–68.
+- ⚠ Citáty přepsané ze screenshotů 25. 10.; ověřit v Krameriu. ⚠ Datum: text „rezignaci oznámil do konce května“ (Borhi 117–118) × Irmanová „1. června 1947 abdikoval“; zkontrolovat u Borhiho, případně sjednotit. ⚠ Prohlášení o AI: období končí 10. 11.; posunout a doplnit (návrh poznámek).
