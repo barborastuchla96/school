@@ -32,3 +32,10 @@ Kap. 4, odstavec „Čtvrtým rozdílem…“ (pozn. 26 a 27 v Google Docu). Ná
 - **pozn. 27 (nově, „Tamtéž“ nahradit, jinak by odkazovalo na Irmanovou):** Borhi, *Hungary in the Cold War*, 117–118. Irmanová mluví o Nagyově „pučistickým způsobem vynucené abdikaci“, k níž došlo „rovněž za spolupráce Spojenecké kontrolní komise“; Irmanová, „Vnitřní procesy“, 61.
 - **Seznam literatury** (abecedně mezi Borhi a Kramer): Irmanová, Eva. „Vnitřní procesy maďarské sovětizace 1944–1949 (Několik poznámek).“ *Slovanský přehled* 100, č. 1 (2014): 35–68.
 - ⚠ Citáty přepsané ze screenshotů 25. 10.; ověřit v Krameriu. ⚠ Datum: text „rezignaci oznámil do konce května“ (Borhi 117–118) × Irmanová „1. června 1947 abdikoval“; zkontrolovat u Borhiho, případně sjednotit. ⚠ Prohlášení o AI: období končí 10. 11.; posunout a doplnit (návrh poznámek).
+
+## 7. 12. 2026: odkaz a ověření citací
+Celé číslo volně jako PDF na webu HIÚ AV ČR: https://www.hiu.cas.cz/user_uploads/vydavatelska_cinnost/periodika/slovansky_prehled/sp_1_2014_fin.pdf (241 s.; článek od tištěné s. 35; tištěná s. 60 = s. 61 v PDF, tištěná s. 61 = s. 62 v PDF).
+Claude porovnal návrhy poznámek s textem PDF:
+- s. 60: „Národní shromáždění ho ale odmítlo zbavit imunity“; „Bélu Kovácse 25. února 1947 zadržely sovětské vojenské orgány pod záštitou Spojenecké kontrolní komise“ ✔ sedí doslova.
+- s. 61: „K obvinění ministerského předsedy Ference Nagye ze spiknutí a k jeho následné, pučistickým způsobem vynucené abdikaci došlo o měsíc později, rovněž za spolupráce Spojenecké kontrolní komise.“ ✔; „zvolil emigraci a 1. června abdikoval“ ✔ (rok v této větě není, plyne z kontextu: Sviridov 28. května 1947).
+- Barbora si stránky musí přečíst sama (pravidlo: necituje se nic, co Barbora neviděla v prameni).
