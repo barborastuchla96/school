@@ -15,8 +15,8 @@
 | **15. 11., 23:59** | **rozbor textu**, min. 5 NS, Moodle 2 | JTB041 | ✅✅ **ODEVZDÁNO 12. 11. 2026** (Moodle 2 / Turnitin, PDF v `odevzdano/`) |
 | **27. 11.** | blok Smetana (datum potvrdila Barbora 15. 10.; karta ho neuvádí) | JTB036 | ✅ proběhl; podle spolužáků nic nového, platí SIS |
 | **13. 12., 24:00** | **recenze** Lux – Mikeszová, Moodle2 | JTB034 | ✅✅ **ODEVZDÁNO 3. 12. 2026** (Moodle 2, PDF v `odevzdano/`) |
-| **15. 12.** | **interpretace 1** (Luňák), 5 NS, mailem jmb504@seznam.cz | JTB039 | ✅ **ODESLÁNO 4. 12.** mailem Literovi (PDF v `odevzdano/`) |
-| **15. 12.** | **interpretace 2** (Lerner), 5 NS, mailem jmb504@seznam.cz | JTB039 | ✅ **ODESLÁNO 4. 12.** mailem Literovi (PDF v `odevzdano/`) |
+| **15. 12.** | **interpretace 1** (Luňák), 5 NS, mailem jmb504@seznam.cz | JTB039 | ✅ **ODESLÁNO 4. 12.** mailem Literovi (PDF v `odevzdano/`); Litera potvrdil příjem (zpráva v SIS, viděno 7. 12.: „Výtečně, díky. B.L.“), hodnocení zatím není |
+| **15. 12.** | **interpretace 2** (Lerner), 5 NS, mailem jmb504@seznam.cz | JTB039 | ✅ **ODESLÁNO 4. 12.** mailem Literovi (PDF v `odevzdano/`); Litera potvrdil příjem (zpráva v SIS, viděno 7. 12.: „Výtečně, díky. B.L.“), hodnocení zatím není |
 | **27. 12., 23:59** | **analýza demokratického přechodu**, min. 7 NS, Moodle 2 | JTB041 | ⬜ nezačatá |
 | **6. 1., 13. 1. nebo 27. 1., 23:59** | **úvaha o tisku** 7–10 NS + **recenze** 3–4 NS, jeden soubor, Moodle | JTB036 | ✅ hotovo 10. 11.: složený soubor zformátovaný, prohlášení vyplněné, rozsah v limitu; blok 27. 11. nic nezměnil |
 | **10. 1., 24:00** | **komparativní studie**, 10–15 NS včetně aparátu, Moodle2 | JTB035 | ✅ **hotová 20. 11.** (Google Doc „JTB035 Komparativní studie … (k odevzdání)“ ve složce „hotové práce“, 14,97 NS vč. aparátu, 38 pozn., prohlášení vyplněno); neodevzdáno; ✅ 5. 12.: odstavec o tisku 231 doplněn, škrty provedeny (14,95 NS, 39 pozn.); ⬜ prohlášení o AI, před odevzdáním ověřit stav tisku 231 |
