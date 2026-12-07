@@ -39,3 +39,10 @@ Claude porovnal návrhy poznámek s textem PDF:
 - s. 60: „Národní shromáždění ho ale odmítlo zbavit imunity“; „Bélu Kovácse 25. února 1947 zadržely sovětské vojenské orgány pod záštitou Spojenecké kontrolní komise“ ✔ sedí doslova.
 - s. 61: „K obvinění ministerského předsedy Ference Nagye ze spiknutí a k jeho následné, pučistickým způsobem vynucené abdikaci došlo o měsíc později, rovněž za spolupráce Spojenecké kontrolní komise.“ ✔; „zvolil emigraci a 1. června abdikoval“ ✔ (rok v této větě není, plyne z kontextu: Sviridov 28. května 1947).
 - Barbora si stránky musí přečíst sama (pravidlo: necituje se nic, co Barbora neviděla v prameni).
+
+## 7. 12. 2026: vloženo do seminárky
+Barbora si s. 60–61 přečetla, citace sedí; na její pokyn vloženo do Google Docu:
+- pozn. 26 a 27 doplněné o Irmanovou (zkrácená forma „Irmanová, „Vnitřní procesy“, 60/61.“ jako u ostatních poznámek; plný údaj v literatuře); v pozn. 27 „Tamtéž“ nahrazeno „Borhi, *Hungary in the Cold War*“.
+- Seznam literatury: Irmanová mezi Borhi a Kramer, s URL na PDF HIÚ AV ČR.
+- Rozsah: přibylo ~620 znaků (z 18,2 na ~18,5 NS); poznámek dál 78.
+- ⬜ prohlášení o AI (období končí 10. 11.; doplnit návrh poznámek z 5. 12. a ověření citací 7. 12.).
