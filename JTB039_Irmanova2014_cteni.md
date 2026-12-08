@@ -46,3 +46,7 @@ Barbora si s. 60–61 přečetla, citace sedí; na její pokyn vloženo do Googl
 - Seznam literatury: Irmanová mezi Borhi a Kramer, s URL na PDF HIÚ AV ČR.
 - Rozsah: přibylo ~620 znaků (z 18,2 na ~18,5 NS); poznámek dál 78.
 - ⬜ prohlášení o AI (období končí 10. 11.; doplnit návrh poznámek z 5. 12. a ověření citací 7. 12.).
+
+## 8. 12. 2026: Barbora prošla a přepsala seminárku
+- Barbora 7.–8. 12. stylisticky přepsala skoro všechny odstavce, změnila název („…: hranice lidové demokracie“) a sama upravila prohlášení o AI (2. října až 7. prosince 2026, Claude + ChatGPT). Poznámek dál 78, Irmanová (pozn. 26, 27) zůstala. Rozsah klesl asi o 2 500 znaků (~1,4 NS), podle dřívějšího měření tedy zhruba 16,8 NS.
+- ⚠ **Věcná změna proti prameni:** československá vláda nově „na mimořádném zasedání 10. července účast jednomyslně odvolala“ (pozn. 41: Parrish a Narinsky, *New Evidence*, 51), a navazující odstavec mluví o „jednodenním odstupu“ (ČSR 10., Maďarsko 11.). Pramen v pozn. 41 na s. 51 doslova: „As soon as the Czechoslovak delegation returned to Prague on July 11, an extraordinary meeting of the Czechoslovak government was held, lasting for almost a whole day…“ (CWIHP Working Paper 9, PDF Wilson Center, ověřil Claude 8. 12.). Pramen tedy říká 11. července, jak stálo v původní verzi. Rozhodne Barbora.
