@@ -21,7 +21,7 @@
 | **6. 1., 13. 1. nebo 27. 1., 23:59** | **úvaha o tisku** 7–10 NS + **recenze** 3–4 NS, jeden soubor, Moodle | JTB036 | ✅ hotovo 10. 11.: složený soubor zformátovaný, prohlášení vyplněné, rozsah v limitu; blok 27. 11. nic nezměnil |
 | **10. 1., 24:00** | **komparativní studie**, 10–15 NS včetně aparátu, Moodle2 | JTB035 | ✅ **hotová 20. 11.** (Google Doc „JTB035 Komparativní studie … (k odevzdání)“ ve složce „hotové práce“, 14,97 NS vč. aparátu, 38 pozn., prohlášení vyplněno); neodevzdáno; ✅ 5. 12.: odstavec o tisku 231 doplněn, škrty provedeny (14,95 NS, 39 pozn.); ⬜ prohlášení o AI, před odevzdáním ověřit stav tisku 231 |
 | **10. 1., 24:00** | **malá seminární práce**, Moodle2 | JTB034 | ✅✅ **ODEVZDÁNO 3. 12. 2026** (Moodle 2, PDF v `odevzdano/`) |
-| **10. 1.** | **seminární práce**, 15 NS s poznámkovým aparátem | JTB039 | ✅ hotová 10. 11. (Google Doc ve složce „hotové práce“, 18,2 NS, 78 pozn.); neodevzdáno; Barbora 4. 12.: pošle zvlášť (ne s interpretacemi); Irmanová vložena 7. 12. (pozn. 26, 27 + literatura); ⬜ prohlášení o AI posunout |
+| **10. 1.** | **seminární práce**, 15 NS s poznámkovým aparátem | JTB039 | ✅ hotová 10. 11. (Google Doc ve složce „hotové práce“, 18,2 NS, 78 pozn.); neodevzdáno; Barbora 4. 12.: pošle zvlášť (ne s interpretacemi); ✅ HOTOVÁ 9. 12. (Irmanová vložena, Barbořina revize, prohlášení 30. 9.–9. 12.); PDF až před odesláním |
 | **15. 1., 17:00** | **test**, Moodle 2 | JTB041 | |
 | **leden–únor** | **test** (datum zatím neznámé) | JTB039 | |
 | **17. 2.** | opravný termín, jen po F | JTB036 | |
@@ -57,7 +57,7 @@ Všech pět předmětů má v SIS „Zk". **Samostatná zkouška mimo to, co je 
 - **JTB034 recenze a malá seminárka:** ✅ odevzdáno 3. 12. 2026. JTB034 tím uzavřený (čeká se na hodnocení).
 - **JTB039 interpretace 1 a 2:** ✅ odeslány 4. 12.
 - **JTB036:** ✅ hotovo, odevzdat 6. 1. / 13. 1. / 27. 1.
-- **JTB039 seminární práce:** ✅ hotová 10. 11., jen odevzdat do 10. 1.
+- **JTB039 seminární práce:** ✅ hotová 9. 12. (po Barbořině revizi), jen odeslat Literovi do 10. 1. (PDF těsně předtím).
 - **JTB035 komparativní studie:** 🔧 odstavec a škrty hotové 5. 12.; zbývá prohlášení o AI a těsně před odevzdáním ověřit stav tisku 231; odevzdat (PDF) do 10. 1.
 - **Admin:** zapsat se na test JTB041 v SIS (test 15. 1.). ⚠ K 28. 11. termín v SIS ještě není vypsaný (Barbora); zkontrolovat znovu v prosinci.
 
