@@ -23,7 +23,7 @@
 | **10. 1., 24:00** | **malá seminární práce**, Moodle2 | JTB034 | ✅✅ **ODEVZDÁNO 3. 12. 2026** (Moodle 2, PDF v `odevzdano/`) |
 | **10. 1.** | **seminární práce**, 15 NS s poznámkovým aparátem | JTB039 | ✅ hotová 10. 11. (Google Doc ve složce „hotové práce“, 18,2 NS, 78 pozn.); neodevzdáno; Barbora 4. 12.: pošle zvlášť (ne s interpretacemi); ✅ HOTOVÁ 9. 12., PDF v `odevzdano/`; 📅 mail Literovi NAPLÁNOVÁN na 21. 12. ze školní adresy (`JTB039_mail_Litera_seminarka.md`) |
 | **15. 1., 17:00** | **test**, Moodle 2 | JTB041 | |
-| **leden–únor** | **test** (datum zatím neznámé) | JTB039 | ⬜ **zápis na termín v SIS se otevírá 12. 12.** (Barbora 9. 12.) |
+| **leden–únor** | **test** (datum zatím neznámé) | JTB039 | ⬜ **zápis na termín v SIS se otevírá 12. 12.** (Barbora 9. 12.). Forma podle Barbory: Litera pošle mailem pár otázek s výběrem odpovědí a pár otevřených, odpovědi se mu vrací jako Google Doc. |
 | **17. 2.** | opravný termín, jen po F | JTB036 | |
 | **2.–28. 2.** | zápis do letního semestru; **JTB034 musí být uzavřený** (prerekvizita JTB043) | | |
 
