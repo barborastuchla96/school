@@ -11,6 +11,8 @@ Dobrý den, pane doktore,
 
 v příloze posílám seminární práci do předmětu JTB039 Mezinárodní vztahy 1939–1990 na téma „Červenec 1947 v Československu a Maďarsku: hranice lidové demokracie“. Děkuji Vám i za tip na práci Evy Irmanové, který jsem v textu využila.
 
+Přeji Vám klidné a příjemné prožití vánočních svátků a vše dobré do nového roku.
+
 S pozdravem
 
 Barbora Stuchlá-Ruokonen
