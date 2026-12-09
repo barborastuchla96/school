@@ -25,3 +25,18 @@
 - **Vykoukal, Litera, Tejchman. *Východ. Vznik, vývoj a rozpad sovětského bloku 1944–1989*.** Libri 2000. (Litera je spoluautor.) Pokrytí Polska 1989 neověřeno.
 - Castle, *Triggering Communism's Collapse* (Rowman & Littlefield 2003): o kulatém stolu; recenze píše, že přidává málo nového. Volitelné.
 - 30. 11.: stažení Haydenové přes WebFetch selhalo (2× timeout 60 s). Podle pravidla se neobchází; Barbora stáhne sama v prohlížeči a nahraje.
+
+## 9. 12. 2026: Haydenová nahraná (Barbora)
+Soubor: celá kniha, 194 s. PDF (přímý odkaz OAPEN z 30. 11. hlásil „restricted“, Barbora stáhla jinou cestou). PDF se do repa necommituje (pravidlo), leží v uploadech sezení. **Tištěná strana = strana PDF − 16.**
+
+**Obsah (tištěné strany):** 1 Introduction (1); 2 Explaining change: agency–structure (12); 3 Explaining the collapse of communism in Poland (33; s. 39–43 medailony respondentů: Jaruzelski, Kiszczak, Rakowski, Kwaśniewski, Michnik, L. Kaczyński, Ciosek, Reykowski, Werblan, Wiatr, Gebethner, Orszulik); 4 PZPR strategic goals (45); 5 Institutional choices of the PZPR: relegalizace Solidarity, prezident, Senát (65); 6 Volební systém a národní listina (87); 7 Volební kampaň (108); 8 Discussion and conclusion (127). Přílohy, poznámky (146), bibliografie (164).
+
+**Mapa na Szobiho strany (Claude, podle obsahu a nadpisů; tvrzení před citací ověří Barbora v textu):**
+1. Stav před pádem: kap. 4 „The structural context“, „The initiation of the Round Table process“ (s. 45–48), „The conditions of change“ vč. mezinárodní situace (s. 58–59); Gorbačov a konec Brežněvovy doktríny (s. 34).
+2. „Moment“ pádu: Haydenová za klíčový považuje výsledek voleb 4. 6. 1989 (s. 33–34). Co Polsko samo bere jako „pád režimu“, musí Barbora rozhodnout a doložit.
+3. Aktéři a vyjednávání: **nejsilnější část knihy**, kap. 4–6 (kulatý stůl, Magdalenka, relegalizace Solidarity s. 66 an., prezident s. 85, Senát s. 81).
+4. První (polo)svobodné volby: s. 33–34 (výsledky: 160 ze 161 opozičních křesel v 1. kole, Senát 99:1, národní listina); kap. 6 „The collapse of the national list“ (s. 100); kap. 7 kampaň.
+5. První demokratická vláda: **Haydenová skoro nepokrývá** (Mazowiecki jen okrajově, např. s. 41, 51, 55, 72). Potřeba dalšího zdroje.
+6. Prvotní reformy: **nepokrývá** (Balcerowicz zmíněn jednou, s. 54). Potřeba dalšího zdroje.
+7. Reflexe: kap. 8 (s. 127–137), kap. 2 teorie přechodu (s. 19–31); navázat na Huntingtona.
+→ Pro strany 5 a 6 hledat druhý zdroj (např. *Dějiny Polska*, NLN 2017, nebo jiný volně dostupný text o vládě Mazowieckého a Balcerowiczově plánu).
