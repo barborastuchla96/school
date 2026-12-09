@@ -23,7 +23,7 @@
 | **10. 1., 24:00** | **malá seminární práce**, Moodle2 | JTB034 | ✅✅ **ODEVZDÁNO 3. 12. 2026** (Moodle 2, PDF v `odevzdano/`) |
 | **10. 1.** | **seminární práce**, 15 NS s poznámkovým aparátem | JTB039 | ✅ hotová 10. 11. (Google Doc ve složce „hotové práce“, 18,2 NS, 78 pozn.); neodevzdáno; Barbora 4. 12.: pošle zvlášť (ne s interpretacemi); ✅ HOTOVÁ 9. 12., PDF v `odevzdano/`; 📅 mail Literovi NAPLÁNOVÁN na 21. 12. ze školní adresy (`JTB039_mail_Litera_seminarka.md`) |
 | **15. 1., 17:00** | **test**, Moodle 2 | JTB041 | |
-| **leden–únor** | **test** (datum zatím neznámé) | JTB039 | |
+| **leden–únor** | **test** (datum zatím neznámé) | JTB039 | ⬜ **zápis na termín v SIS se otevírá 12. 12.** (Barbora 9. 12.) |
 | **17. 2.** | opravný termín, jen po F | JTB036 | |
 | **2.–28. 2.** | zápis do letního semestru; **JTB034 musí být uzavřený** (prerekvizita JTB043) | | |
 
@@ -59,6 +59,7 @@ Všech pět předmětů má v SIS „Zk". **Samostatná zkouška mimo to, co je 
 - **JTB036:** ✅ hotovo, odevzdat 6. 1. / 13. 1. / 27. 1.
 - **JTB039 seminární práce:** ✅ hotová 9. 12., PDF hotové, mail Literovi naplánovaný na 21. 12. (po 21. 12. ověřit, že odešel).
 - **JTB035 komparativní studie:** 🔧 odstavec a škrty hotové 5. 12.; zbývá prohlášení o AI a těsně před odevzdáním ověřit stav tisku 231; odevzdat (PDF) do 10. 1.
+- **Admin:** ⬜ JTB039: zapsat se na test Litery v SIS, zápis od 12. 12. (Barbora 9. 12.).
 - **Admin:** zapsat se na test JTB041 v SIS (test 15. 1.). ⚠ K 28. 11. termín v SIS ještě není vypsaný (Barbora); zkontrolovat znovu v prosinci.
 
 ## 5. Otevřené otázky
