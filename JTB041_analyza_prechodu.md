@@ -40,3 +40,11 @@ Soubor: celá kniha, 194 s. PDF (přímý odkaz OAPEN z 30. 11. hlásil „restr
 6. Prvotní reformy: **nepokrývá** (Balcerowicz zmíněn jednou, s. 54). Potřeba dalšího zdroje.
 7. Reflexe: kap. 8 (s. 127–137), kap. 2 teorie přechodu (s. 19–31); navázat na Huntingtona.
 → Pro strany 5 a 6 hledat druhý zdroj (např. *Dějiny Polska*, NLN 2017, nebo jiný volně dostupný text o vládě Mazowieckého a Balcerowiczově plánu).
+
+## 9. 12. 2026: další literatura (Claude, WebSearch; obsah do práce až po přečtení Barborou)
+**Strany 5–6 (vláda Mazowieckého, Balcerowiczův plán):**
+- **Lipton, David – Sachs, Jeffrey.** „Creating a Market Economy in Eastern Europe: The Case of Poland.“ *Brookings Papers on Economic Activity* 1990, č. 1. Volně jako PDF: https://www.brookings.edu/wp-content/uploads/1990/01/1990a_bpea_lipton_sachs_fischer_kornai.pdf (Claude ověřil 9. 12.: stáhne se, 73 s., autoři byli poradci Solidarity; program od 1. 1. 1990, nástup vlády Mazowieckého). Pozor: autoři reformy sami navrhovali, nejsou neutrální.
+- **Michnik, Adam.** „Your President, Our Prime Minister“ (Gazeta Wyborcza, 3. 7. 1989), anglický překlad v projektu *Making the History of 1989* (GMU): https://chnm.gmu.edu/1989/items/show/400.html. Primární pramen ke vzniku vlády.
+- **Spiro, Nicholas.** *The Politics of Economic Transition: ‘Shock Therapy’ in Poland 1990–1991.* Disertace, University of Kent, 1998, Kent Academic Repository (CC): https://kar.kent.ac.uk/id/document/3227973 (neověřeno).
+- Polsky, volitelně: *Politeja* 2019, spor o hospodářský program ve vládě Mazowieckého: https://journals.akademicka.pl/politeja/article/download/1238/1110; IPN, transformace 1988–1991: https://czasopisma.ipn.gov.pl/index.php/inrr/article/download/2738/2757/3954 (obsah neověřen).
+**Z povinné literatury JTB041 (karta SIS):** Huntington, „Democracy’s Third Wave“ (už přečtený k rozboru), Gaddis, *The Cold War: A New History*, kap. „The Triumph of Hope“ (rok 1989 včetně Polska), Kissinger, *Umění diplomacie*, kap. „Konec studené války“ (kontext pro stranu 7).
