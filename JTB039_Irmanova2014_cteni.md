@@ -63,3 +63,4 @@ Barbora si s. 60–61 přečetla, citace sedí; na její pokyn vloženo do Googl
   - v úvodu smazána věta „Zaměřuji se na období od jara do podzimu 1947, podle potřeby se však vracím i k roku 1945 a sleduji další vývoj do roku 1948.“ (vymezení zůstává v kap. 3);
   - v kap. 6 smazán odstavec „Pro pochopení sovětského postoje jsou důležité i červnové analýzy…“ (Novikov, Varga, opakoval kap. 5) i s poznámkami; následující „Tamtéž, 28.“ by pak ukazovalo na Borhiho, proto změněno na „Parrish a Narinsky, *New Evidence*, 28.“ (nyní pozn. 34).
   - Poznámek 75, rozsah −640 znaků (zhruba 16,4 NS).
+- **9. 12., poslední průchod Barbory:** stylistické úpravy v úvodu, kap. 3, 6, 7, 8 a závěru; věcně beze změny (data 10./11. července sedí, „Praha i Budapešť odmítly účast 11. července“ odpovídá pramenům). Formát, 75 poznámek a řetězy „Tamtéž“ zkontrolovány (Claude): v pořádku. **Práce hotová**; PDF až před odesláním Literovi.
