@@ -2,7 +2,7 @@
 
 **Komu:** jmb504@seznam.cz
 **Odkud:** školní adresa (50121202@fsv.cuni.cz)
-**Kdy:** naplánované odeslání (Barbora, cca za 10 dní; termín 10. 1. 2027)
+**Kdy:** naplánováno 9. 12. na 21. 12. 2026 (Barbora, školní Gmail)
 **Příloha:** `odevzdano/JTB039_Seminarka_Stuchla-Ruokonen.pdf` (15 stran A4, TNR)
 
 **Předmět:** JTB039 – seminární práce (Barbora Stuchlá-Ruokonen)
