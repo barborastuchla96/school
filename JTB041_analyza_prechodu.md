@@ -49,3 +49,16 @@ Soubor: celá kniha, 194 s. PDF (přímý odkaz OAPEN z 30. 11. hlásil „restr
 - ~~Polsky, volitelně~~ (Barbora 9. 12.: polsky neumí, polské zdroje nepoužívat): *Politeja* 2019, spor o hospodářský program ve vládě Mazowieckého: https://journals.akademicka.pl/politeja/article/download/1238/1110; IPN, transformace 1988–1991: https://czasopisma.ipn.gov.pl/index.php/inrr/article/download/2738/2757/3954 (obsah neověřen).
 **Z povinné literatury JTB041 (karta SIS):** Huntington, „Democracy’s Third Wave“ (už přečtený k rozboru), Gaddis, *The Cold War: A New History*, kap. „The Triumph of Hope“ (rok 1989 včetně Polska), Kissinger, *Umění diplomacie*, kap. „Konec studené války“ (kontext pro stranu 7).
 - *Claudova chyba 9. 12.: Claude Barboře napsal, že Liptona–Sachse a Michnika „zatím neotevřela“. Nemohl to vědět (zdroje dostala odkazem a za 5,5 h je mohla přečíst); předpoklad vydaný za fakt.*
+
+## Kontrola první verze (9. 12. 2026)
+
+Doc „Analýza demokratického přechodu – Polsko (1989–1991) – pracovní verze 1“ (https://docs.google.com/document/d/1wl3EAIE3sOOS-9AqaVPiv-TSV2b0DGOecGXQBA6TY0Y/edit), text napsala Barbora, Claude kontroloval.
+
+- **Rozsah:** 13 825 znaků bez poznámek (7,68 NS) ✅; oddíly 1–7 po cca 1 600–2 700 zn.
+- **Struktura:** odpovídá 7 stranám zadání.
+- **Hayden:** všechna citovaná místa ověřena proti PDF (tištěná = PDF − 16): s. 1, 2, 3, 33–34, 45, 52–53, 68–69, 72–73, 76–77, 83–86, 97–102, 115–118, 121–122, 127, 146 pozn. 1. Vydání: „First published 2006 / Published 2017 by Routledge“.
+- **Lipton–Sachs:** ověřeno s. 75, 77, 81, 109, 111–113, 115, 121, 125, 127; rozsah článku 75–133 sedí.
+- **Huntington s. 13–16:** sedí s dřívějším ověřením.
+- **Web ověřen:** Polish History (Mazowiecki: Kiszczak, ZSL a SD, 24. 8., vnitro a obrana, 402 pro a 13 zdržení), Kozłowski (začátek března 1990, 27. 5. 1990), Michnik (3. 7. 1989, č. 40, s. 1, Foglová, citovaná místa), RRCHNM Poland a Czechoslovakia, IMF (místopředseda vlády a ministr financí od září 1989, 1. 1. 1990).
+- **Neověřeno (ochrana proti botům, neobcházeno):** president.pl 1989, IPU 1991, IPU 1989, senat.gov.pl.
+- **Připomínky:** symbolický moment podle státu (zadání), Senát (polsky) nahradit Polish History, IPU 1989 chybí v poznámce i bibliografii, jednotné oddělování zdrojů středníkem, „Tamtéž“ v pozn. 25, název Michnikova článku v textu a v poznámce jinak, chybí prohlášení o AI, odstranit „pracovní verze 1“ a pracovní přehled.
