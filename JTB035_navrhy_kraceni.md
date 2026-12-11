@@ -136,3 +136,8 @@ Umístění: Závěr, za 1. odstavec (nebo konec 4.3, bod 2).
 **Rozsah po škrtech:** 26 902 znaků = 14,95 NS (limit 27 000; rezerva 98 znaků). Prohlášení o AI se do rozsahu nepočítá.
 
 **Zbývá:** prohlášení o AI (období „od září do 20. listopadu 2026“ posunout; zmínit, že návrh odstavce o vývoji po září připravil Claude a Barbora ho přepracovala); před odevzdáním ověřit stav tisku 231 (výbor 10. 12.).
+
+## 11. 12. 2026: kontrola tisku 231 po výboru 10. 12.
+- Historie tisku 231 (psp.cz přes WebFetch, „Stav projednávání ke dni: 11. prosince 2026“): poslední záznam je stále usnesení výboru pro média a kulturu k tisku 231/1 (rozesláno 30. 10. 2026), projednávání přerušeno, „další projednávání možné od 24. 12. 2026“. Ze schůze výboru 10. 12. (č. 15, tisk na pozvánce jako „možné projednání“) žádný záznam. Text usnesení 231/1 (PDF) se nepodařilo přečíst.
+- Důsledek pro text: poslední věta odstavce „Mimo sledované období…“ („zákon přijat nebyl“) platí dál; úprava není nutná. Před odevzdáním znovu ověřit (výbor může jednat od 24. 12.) a případně posunout „staženo 5. prosince 2026“ v pozn. 39.
+- Rozsah dokumentu podle count35.py 11. 12.: 26 367 zn. vč. aparátu (14,65 NS), 39 poznámek.
