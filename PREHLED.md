@@ -58,7 +58,7 @@ Všech pět předmětů má v SIS „Zk". **Samostatná zkouška mimo to, co je 
 - **JTB039 interpretace 1 a 2:** ✅ odeslány 4. 12.
 - **JTB036:** ✅ hotovo, odevzdat 6. 1. / 13. 1. / 27. 1.
 - **JTB039 seminární práce:** ✅ hotová 9. 12., PDF hotové, mail Literovi naplánovaný na 21. 12. (po 21. 12. ověřit, že odešel).
-- **JTB035 komparativní studie:** ✅ připravená 15. 12. (14,98 NS vč. aparátu, 37 pozn., vývoj tisku 231 uzavřen k 10. 12., prohlášení odsouhlaseno Barborou); ⬜ export PDF a odevzdání (Moodle2) do 10. 1.
+- **JTB035 komparativní studie:** ✅ připravená 15. 12. (14,98 NS vč. aparátu, 37 pozn., vývoj tisku 231 uzavřen k 10. 12., prohlášení odsouhlaseno Barborou); ✅ PDF exportováno 15. 12. (`odevzdano/`); ⬜ odevzdat na Moodle2 do 10. 1.
 - **Admin:** ⬜ JTB039: zapsat se na test Litery v SIS, zápis od 12. 12. (Barbora 9. 12.).
 - **Admin:** zapsat se na test JTB041 v SIS (test 15. 1.). ⚠ K 28. 11. termín v SIS ještě není vypsaný (Barbora); zkontrolovat znovu v prosinci.
 
