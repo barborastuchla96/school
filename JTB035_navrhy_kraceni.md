@@ -148,3 +148,10 @@ Umístění: Závěr, za 1. odstavec (nebo konec 4.3, bod 2).
 - *Claudova chyba 11. a 13. 12.: Claude Barboře napsal, že výbor 10. 12. „nic nerozhodl“ a v historii „z té schůze nic není“. Kontrola 11. 12. proběhla před zveřejněním záznamu (rozesláno 11. 12. 10:53); 13. 12. to Claude zopakoval jako fakt bez nové kontroly. Ve skutečnosti výbor jednal a projednávání podruhé přerušil (usnesení č. 94).*
 - **14. 12., na pokyn Barbory („dej to tam takhle“):** v odstavci „Mimo sledované období…“ věta o výboru → „…a výbor pro média a kulturu pak projednávání 29. října i 10. prosince 2026 přerušil.“; „Tento vývoj do hlavní komparace nezahrnuji.“ → „Vývoj sleduji do 10. prosince 2026 a do hlavní komparace ho nezahrnuji.“; pozn. 39 doplněna „; Výbor pro média a kulturu, usnesení č. 94 z 10. prosince 2026, tisk 231/2 (staženo 14. prosince 2026)“. Rozsah 26 509 zn. vč. aparátu (14,73 NS), 39 pozn. ⚠ V seznamu pramenů u historie tisku 231 stále „staženo 5. prosince 2026“.
 - **15. 12., na pokyn Barbory:** v seznamu pramenů u historie tisku 231 „staženo 5. prosince 2026“ → „staženo 14. prosince 2026“.
+
+## 15. 12. 2026: kontrola po úpravách Barbory („je to připravené?“)
+- Barbora přepsala řadu vět (úvod, metoda 2.x, 4.1, 4.3, Závěr), smazala pozn. Hopkin 293 a „Tamtéž“ (39 → 37 pozn.), prohlášení: období „od září do 15. prosince 2026“, jinak beze změny.
+- **Rozsah: 27 191 zn. vč. aparátu = 15,11 NS → přes limit 15 NS o 191 zn.**
+- Chyby: „prvními devíti měsíci jejich vládní účasti“ (SPD → její); „Vládní účast PS od roku 2023 se zabývám“ (→ Vládní účastí); „Za pozornost stojí i vývoj po skončení sledovaného období. Radim Fiala navrhl … jeho předřazení“ (zájmeno „jeho“ nemá předchozí větu s tiskem 231).
+- Prohlášení: odstavec o vývoji po uzavření období vznikl z Claudova návrhu (5. 12.) a 14. 12. Claude navrhl i dvě věty, které Barbora převzala; „napsala sama“ bez zmínky o tom připomenuto Barboře (rozhoduje B.).
+- Návrhy škrtů (Claude): přeformulovat větu o Fialovi (−23, zároveň oprava „jeho“), zkrátit „Která ze sledovaných strategií…“ (−49), škrtnout poslední větu Závěru „Srovnání obou případů ale ukazuje…“ (−153); dohromady −225 → cca 26 966.
