@@ -80,11 +80,20 @@ A 100–91, B 90–81, C 80–71, D 70–61, E 60–51, F 50 a méně.
 ## Přehledy okruhů
 `JTB041_test_okruhy.md`: ke každému okruhu texty v kostce, odpovědi na kontrolní otázky jen z textů (se stranami), tabulka dat a pojmů, 8 cvičných otázek. Na začátku tabulka toho, co v readeru chybí.
 
-## Návrh rozvrhu (Claude, 18. 12., k odsouhlasení)
-- **21. 12.–3. 1.: čtení po dvojicích okruhů** s přehledem vedle: A+B, C+D, E+F. Huntington, Gaddis a Lerner už má Barbora přečtené, F a část C tedy půjdou rychle.
-- **4.–8. 1.: test u Litery** (pá 8. 1.), Szobi stranou.
-- **9.–14. 1.: opakování na Szobiho.** Kontrolní otázky zpaměti, cvičné otázky, mezery z tabulky (co v readeru není).
-- **15. 1., 17:00:** test.
+## Rozvrh (upraveno 18. 12. podle Barbory)
+Barbora nechce číst všechno; učí se z přehledů, čte jen místa, kterým z přehledu nerozumí. **Přečtené má (Barbora, 18. 12.): Huntington, Gaddis, Lerner, Luňák.** ⚠ U Luňáka ověřit, jestli šlo o kapitolu „V osidlech détente“ (pro JTB039 četla s. 67–74).
+
+| kdy | co | z přehledu (nečteno) |
+|---|---|---|
+| 21.–23. 12. | okruh A | Nolan „Cooperation…“, Louis |
+| 27.–30. 12. | okruhy B a C | Nolan „Culture wars“, Nečasová, Kissinger *Uspořádání světa* |
+| 1.–3. 1. | okruhy D a E | Cohen–Tucker, Kissinger *Umění diplomacie*, Reuveny–Prakash |
+| průběžně | mezery z videozáznamu bloku | body d), e), f), i), j) přednášky |
+| 4.–8. 1. | test Litera (pá 8. 1.) | |
+| 9.–14. 1. | opakování: kontrolní a cvičné otázky, F jen osvěžit | |
+| 15. 1., 17:00 | test | |
+
+Prezentace = jen videozáznam bloku 16. 10. (Barbora, 18. 12.).
 
 ## Log
 - 18. 12.: přehledy okruhů A–F vytvořeny (Claude, ze všech 12 textů readeru; čeština OCR), namátkově ověřeny čtyři údaje. Návrh rozvrhu.
