@@ -81,7 +81,7 @@ A 100–91, B 90–81, C 80–71, D 70–61, E 60–51, F 50 a méně.
 `JTB041_test_okruhy.md`: ke každému okruhu texty v kostce, odpovědi na kontrolní otázky jen z textů (se stranami), tabulka dat a pojmů, 8 cvičných otázek. Na začátku tabulka toho, co v readeru chybí.
 
 ## Rozvrh (upraveno 18. 12. podle Barbory)
-Barbora nechce číst všechno; učí se z přehledů, čte jen místa, kterým z přehledu nerozumí. **Přečtené má (Barbora, 18. 12.): Huntington, Gaddis, Lerner, Luňák.** ⚠ U Luňáka ověřit, jestli šlo o kapitolu „V osidlech détente“ (pro JTB039 četla s. 67–74).
+Barbora nechce číst všechno; učí se z přehledů, čte jen místa, kterým z přehledu nerozumí. **Přečtené má (Barbora, 18. 12.): Huntington, Gaddis, Lerner, Luňák.** U Luňáka celou kapitolu „V osidlech détente“ (Barbora, 18. 12.).
 
 | kdy | co | z přehledu (nečteno) |
 |---|---|---|
