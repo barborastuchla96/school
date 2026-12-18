@@ -77,5 +77,15 @@ A 100–91, B 90–81, C 80–71, D 70–61, E 60–51, F 50 a méně.
 - Barbora nahrála 18. 12. všech 12 textů z readeru jako PDF (do repa se necommitují). Nečasová, Luňák, Cohen–Tucker a oba Kissingerové jsou skeny, text převeden OCR.
 - Co už Barbora četla: Huntington (rozbor), Gaddis (použit), Lerner (interpretace JTB039), Luňák (jiná pasáž pro JTB039).
 
+## Přehledy okruhů
+`JTB041_test_okruhy.md`: ke každému okruhu texty v kostce, odpovědi na kontrolní otázky jen z textů (se stranami), tabulka dat a pojmů, 8 cvičných otázek. Na začátku tabulka toho, co v readeru chybí.
+
+## Návrh rozvrhu (Claude, 18. 12., k odsouhlasení)
+- **21. 12.–3. 1.: čtení po dvojicích okruhů** s přehledem vedle: A+B, C+D, E+F. Huntington, Gaddis a Lerner už má Barbora přečtené, F a část C tedy půjdou rychle.
+- **4.–8. 1.: test u Litery** (pá 8. 1.), Szobi stranou.
+- **9.–14. 1.: opakování na Szobiho.** Kontrolní otázky zpaměti, cvičné otázky, mezery z tabulky (co v readeru není).
+- **15. 1., 17:00:** test.
+
 ## Log
+- 18. 12.: přehledy okruhů A–F vytvořeny (Claude, ze všech 12 textů readeru; čeština OCR), namátkově ověřeny čtyři údaje. Návrh rozvrhu.
 - 18. 12.: soubor založen, kontrolní otázky přepsány z karty SIS (Claude). Heslo do Moodlu z karty se nepřepisuje.
