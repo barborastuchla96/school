@@ -80,18 +80,16 @@ A 100–91, B 90–81, C 80–71, D 70–61, E 60–51, F 50 a méně.
 ## Přehledy okruhů
 `JTB041_test_okruhy.md`: ke každému okruhu texty v kostce, odpovědi na kontrolní otázky jen z textů (se stranami), tabulka dat a pojmů, 8 cvičných otázek. Na začátku tabulka toho, co v readeru chybí.
 
-## Rozvrh (upraveno 18. 12. podle Barbory)
-Barbora nechce číst všechno; učí se z přehledů, čte jen místa, kterým z přehledu nerozumí. **Přečtené má (Barbora, 18. 12.): Huntington, Gaddis, Lerner, Luňák.** U Luňáka celou kapitolu „V osidlech détente“ (Barbora, 18. 12.).
+## Rozvrh (upraveno 18. 12.: jet podle kontrolních otázek)
+Barbora se učí podle 28 kontrolních otázek (`JTB041_test_otazky.md`), texty nečte. Přečtené má Huntington, Gaddis, Lerner a Luňák (celou kapitolu „V osidlech détente“).
 
-| kdy | co | z přehledu (nečteno) |
-|---|---|---|
-| 21.–23. 12. | okruh A | Nolan „Cooperation…“, Louis |
-| 27.–30. 12. | okruhy B a C | Nolan „Culture wars“, Nečasová, Kissinger *Uspořádání světa* |
-| 1.–3. 1. | okruhy D a E | Cohen–Tucker, Kissinger *Umění diplomacie*, Reuveny–Prakash |
-| průběžně | mezery z videozáznamu bloku | body d), e), f), i), j) přednášky |
-| 4.–8. 1. | test Litera (pá 8. 1.) | |
-| 9.–14. 1. | opakování: kontrolní a cvičné otázky, F jen osvěžit | |
-| 15. 1., 17:00 | test | |
+| kdy | co |
+|---|---|
+| 21. 12.–3. 1. | otázky A–E, zhruba okruh za dva tři dny; F jen projít |
+| průběžně | ⚠ otázky bez odpovědi v readeru: dohledat ve videu bloku (body d, e, f, i, j) |
+| 4.–8. 1. | test Litera (pá 8. 1.) |
+| 9.–14. 1. | opakování všech 28 otázek zpaměti; volitelně cvičné otázky z `JTB041_test_okruhy.md` |
+| 15. 1., 17:00 | test |
 
 Prezentace = jen videozáznam bloku 16. 10. (Barbora, 18. 12.).
 
