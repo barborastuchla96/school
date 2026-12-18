@@ -5,7 +5,7 @@
 ## Program celkem
 180 kr.: povinné společného základu 78, povinné specializační 84, volitelné 18. Výuka online v blocích, pátek 14–20.
 
-## Doporučený průběh (studijní plán 2024/25 v rozvrhu LS 2025)
+## Doporučený průběh (příručka IMS „Praktický průvodce teritoriálními studii“, stav srpen 2026, s. 24–26; shodně se studijním plánem v rozvrhu LS 2025)
 | ročník | ZS | LS |
 |---|---|---|
 | 1. | JTB034, JTB035, JTB039, JTB036 | JTB037, JTB040, JTB044, JTB038 |
@@ -32,4 +32,5 @@
 
 ## Otevřené
 - ⬜ Rozvrh LS 2027 (kolize bloků). V LS 2025: JTB045 28. 2., JTB043 11. 4., bez kolize s předměty 1. ročníku.
-- ⬜ Pravidla zápisu (max. kreditů, předměty vyšších ročníků): příručka IMS „Praktický průvodce teritoriálními studii“.
+- Příručka IMS (s. 23–24): doporučený průchod „není povinný, nicméně Vám umožní bezpečně předejít nežádoucím potížím“; volitelné předměty: distanční studium nemá povinně volitelné, doporučuje kurzy z druhé specializace, započítá se max. 18 kr. Rozvrh přijde e-mailem před začátkem zápisu. Na začátku semestru online setkání s garantem.
+- ⬜ Minimum kreditů pro postup do 2. ročníku: Pravidla pro organizaci studia FSV (příručka na ně odkazuje), neověřeno.
