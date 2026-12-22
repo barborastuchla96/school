@@ -1,6 +1,6 @@
 # Letní semestr 2026/2027: návrh zápisu
 
-*Založeno 18. 12. 2026 (Claude). Zdroje: Karolinka FSV, studijní plán J26BDTSSD1815 (spec. Soudobé dějiny, distanční, ak. rok 2026/27), text vložila Barbora 18. 12.; skupiny prerekvizit R056–R061 ze SIS (is.cuni.cz, rok 2026, načteno 18. 12.); rozvrh distančního studia LS 2024/2025 (`rozvrh_DS_2025_LS_final_3.pdf`, Barbořin Drive) se studijním plánem po ročnících za 2024/25. Rozvrh na LS 2027 zatím zveřejněný není.* **Zápis do LS: 2.–28. 2. 2027.**
+*Založeno 18. 12. 2026 (Claude). Zdroje: Karolinka FSV, studijní plán J26BDTSSD1815 (spec. Soudobé dějiny, distanční, ak. rok 2026/27), text vložila Barbora 18. 12.; skupiny prerekvizit R056–R061 ze SIS (is.cuni.cz, rok 2026, načteno 18. 12.); rozvrh distančního studia LS 2024/2025 (`rozvrh_DS_2025_LS_final_3.pdf`, Barbořin Drive) se studijním plánem po ročnících za 2024/25. Rozvrh na LS 2027 zatím zveřejněný není.* **Zápis do LS (bakaláři): od 2. 2. 2027 11:00 do 28. 2. 2027 23:59; výuka od 15. 2. 2027.** *(Harmonogram FSV na fsv.cuni.cz, ověřeno 22. 12. 2026; předběžný zápis neuveden. Zkouškové ZS 11. 1.–14. 2. 2027.)*
 
 ## Program celkem
 180 kr.: povinné společného základu 78, povinné specializační 84, volitelné 18. Výuka online v blocích, pátek 14–20.
