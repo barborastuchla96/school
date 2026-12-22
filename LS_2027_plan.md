@@ -30,6 +30,11 @@
 
 **Nejde:** JTB049–051 (prerekvizita R058 = letošní LS předměty), JTB053, 055 (R061), JTB042 (jen ZS).
 
+## Zakončení (Barbora z karty SIS, 22. 12.)
+- **JTB043: zkouška ústní.** Barbora: „to bude průšvih“. Ostatní podmínky karty ⬜ (Barbora poslala jen způsob zkoušky).
+- JTB045: ⬜ karta zatím neposlána.
+- Claude: karty SIS automaticky načíst nejde (ověření „skutečný uživatel“, neobchází se).
+
 ## Otevřené
 - ⬜ Rozvrh LS 2027 (kolize bloků). V LS 2025: JTB045 28. 2., JTB043 11. 4., bez kolize s předměty 1. ročníku.
 - Příručka IMS (s. 23–24): doporučený průchod „není povinný, nicméně Vám umožní bezpečně předejít nežádoucím potížím“; volitelné předměty: distanční studium nemá povinně volitelné, doporučuje kurzy z druhé specializace, započítá se max. 18 kr. Rozvrh přijde e-mailem před začátkem zápisu. Na začátku semestru online setkání s garantem.
