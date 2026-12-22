@@ -55,7 +55,7 @@ Všech pět předmětů má v SIS „Zk". **Samostatná zkouška mimo to, co je 
 
 - **JTB041 rozbor (Huntington):** ✅ odevzdáno 12. 11. 2026.
 - **JTB041 analýza (Polsko):** ✅ odevzdáno 17. 12. 2026.
-- **JTB034 recenze a malá seminárka:** ✅ odevzdáno 3. 12. 2026. JTB034 tím uzavřený (čeká se na hodnocení).
+- **JTB034 recenze a malá seminárka:** ✅ odevzdáno 3. 12. 2026. JTB034 tím uzavřený (čeká se na hodnocení; Kubát opravuje v půlce ledna, podle Barbory 22. 12.).
 - **JTB039 interpretace 1 a 2:** ✅ odeslány 4. 12.
 - **JTB036:** ✅ hotovo, odevzdat 6. 1. / 13. 1. / 27. 1.
 - **JTB039 seminární práce:** ✅ hotová 9. 12., PDF hotové, mail Literovi naplánovaný na 21. 12. (po 21. 12. ověřit, že odešel).

@@ -37,7 +37,7 @@
 
 ## Rozhodnutí Barbory (22. 12.)
 **LS 2027: šest předmětů, 38 kr.** JTB037, 038, 040, 044 + **JTB045 + JTB043** (ústní zkoušku si chce „vyzkoušet hned“).
-- ⚠ Podmínka JTB043: **JTB034 uzavřený do zápisu (2.–28. 2.).** Obě práce odevzdány 3. 12., čeká se na hodnocení Kubáta (obě min. E). Pokud známka do zápisu nebude, JTB043 zapsat nepůjde.
+- ⚠ Podmínka JTB043: **JTB034 uzavřený do zápisu (2.–28. 2.).** Obě práce odevzdány 3. 12., čeká se na hodnocení Kubáta (obě min. E). Pokud známka do zápisu nebude, JTB043 zapsat nepůjde. **Kubát (podle Barbory, 22. 12.): opravuje všechno až v půlce ledna, po deadlinu 10. 1.** Do začátku zápisu 2. 2. to vychází s rezervou. ⬜ Koncem ledna zkontrolovat známku v SIS.
 
 ## Otevřené
 - ⬜ Rozvrh LS 2027 (kolize bloků). V LS 2025: JTB045 28. 2., JTB043 11. 4., bez kolize s předměty 1. ročníku.
