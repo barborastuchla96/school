@@ -32,8 +32,12 @@
 
 ## Zakončení (Barbora z karty SIS, 22. 12.)
 - **JTB043: zkouška ústní.** Barbora: „to bude průšvih“. Ostatní podmínky karty ⬜ (Barbora poslala jen způsob zkoušky).
-- JTB045: ⬜ karta zatím neposlána.
+- **JTB045: zkouška není** (Barbora, 22. 12.; studijní plán uvádí „Zk“, rozhoduje karta). Podrobnosti karty ⬜.
 - Claude: karty SIS automaticky načíst nejde (ověření „skutečný uživatel“, neobchází se).
+
+## Rozhodnutí Barbory (22. 12.)
+**LS 2027: šest předmětů, 38 kr.** JTB037, 038, 040, 044 + **JTB045 + JTB043** (ústní zkoušku si chce „vyzkoušet hned“).
+- ⚠ Podmínka JTB043: **JTB034 uzavřený do zápisu (2.–28. 2.).** Obě práce odevzdány 3. 12., čeká se na hodnocení Kubáta (obě min. E). Pokud známka do zápisu nebude, JTB043 zapsat nepůjde.
 
 ## Otevřené
 - ⬜ Rozvrh LS 2027 (kolize bloků). V LS 2025: JTB045 28. 2., JTB043 11. 4., bez kolize s předměty 1. ročníku.

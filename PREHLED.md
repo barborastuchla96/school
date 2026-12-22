@@ -25,7 +25,7 @@
 | **15. 1., 17:00** | **test**, Moodle 2 | JTB041 | bez zápisu v SIS, test se objeví v Moodle 2 (Szobi přes spolužačku, 15. 12.) |
 | **pá 8. 1. 2027** | **test** | JTB039 | ✅ zapsáno v SIS (Barbora 15. 12.); čas neuveden. Forma podle Barbory: Litera pošle mailem pár otázek s výběrem odpovědí a pár otevřených, odpovědi se mu vrací jako Google Doc. Úspěšný test je podmínkou zkoušky. |
 | **17. 2.** | opravný termín, jen po F | JTB036 | |
-| **2.–28. 2.** | zápis do letního semestru; **JTB034 musí být uzavřený** (prerekvizita JTB043) | | |
+| **2.–28. 2.** | zápis do letního semestru: JTB037, 038, 040, 044 + JTB045 + JTB043 (38 kr., `LS_2027_plan.md`); **JTB034 musí být uzavřený** (prerekvizita JTB043) | | |
 
 ---
 
