@@ -13,7 +13,7 @@
 
 a) cíle a organizace; b) základní literatura; c) interpretační rámce, koncepty, terminologie; d) geopolitika po 2. sv. válce: Marshallův plán, dekolonizace, železná opona; e) společnost v 50. letech v USA a ve východním bloku; f) geopolitické problémy „první“ studené války; g) koncept détente; h) ekonomická situace „východu“ a „západu“ na přelomu 60. a 70. let; i) „druhá“ studená válka a vztah Reagan–Gorbačov; j) rozpad východního bloku; k) demokratické transformace na počátku 90. let; l) co si student odnese.
 
-⚠ Prezentace ani záznam bloku v projektu nejsou.
+**Videozáznam bloku 16. 10.:** https://stream.ims.fsv.cuni.cz/cs/media/767f84b752fb48e0bd93fc73841c535e (Barbora, 23. 12.; Szobi ho sdílel odkazem). Prezentace zvlášť není.
 
 ## Okruhy, literatura, klíčová slova a kontrolní otázky (karta SIS, doslova)
 
