@@ -16,7 +16,8 @@ a) cíle a organizace; b) základní literatura; c) interpretační rámce, konc
 **Videozáznam bloku 16. 10.:** https://stream.ims.fsv.cuni.cz/cs/media/767f84b752fb48e0bd93fc73841c535e (Barbora, 23. 12.; Szobi ho sdílel odkazem). Prezentace zvlášť není.
 
 **Poznámky Barbory z videa (23. 12.):**
-- **UNRRA**: o ní Szobi mluvil nejdéle.
+- **UNRRA**: o ní Szobi mluvil nejdéle, hlavně **srovnání s Marshallovým plánem**.
+  - Claude (obecné znalosti, ne z přednášky): UNRRA 1943–1947, mezinárodní (pod hlavičkou Spojených národů), pomoc i do sovětské sféry, bez politických podmínek, akutní pomoc (potraviny, léky, uprchlíci) · Marshallův plán 1948–1952, americký, jen Západ (SSSR a satelity odmítly), podmínky (spolupráce v OEEC, embargo, protihodnotové fondy), cíl obnova a zadržení komunismu.
 
 ## Okruhy, literatura, klíčová slova a kontrolní otázky (karta SIS, doslova)
 
