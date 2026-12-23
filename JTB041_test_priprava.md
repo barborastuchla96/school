@@ -15,6 +15,9 @@ a) cíle a organizace; b) základní literatura; c) interpretační rámce, konc
 
 **Videozáznam bloku 16. 10.:** https://stream.ims.fsv.cuni.cz/cs/media/767f84b752fb48e0bd93fc73841c535e (Barbora, 23. 12.; Szobi ho sdílel odkazem). Prezentace zvlášť není.
 
+**Poznámky Barbory z videa (23. 12.):**
+- **UNRRA**: o ní Szobi mluvil nejdéle.
+
 ## Okruhy, literatura, klíčová slova a kontrolní otázky (karta SIS, doslova)
 
 ### A. Nové geopolitické výzvy po konci druhé světové války a vznik bipolárního světa
