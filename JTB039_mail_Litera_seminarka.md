@@ -21,3 +21,4 @@ Teritoriální studia, 1. ročník, distanční forma
 ---
 *Log AI: 9. 12. 2026. PDF vyexportoval Claude z Google Docu po Barbořině poslední kontrole; před exportem opraveno písmo čísla stránky (bylo Arial) a tučné písmo u nadpisů 6, 8 a „Seznam použité literatury“. Návrh mailu sestavil Claude; Barbora ho upraví a naplánuje sama.*
 - **21. 12. 2026: ODESLÁNO** (naplánovaný mail odešel, ověřila Barbora v Odeslaných 22. 12.). Litera zatím neodpověděl.
+- **22./23. 12. 2026:** Litera odpověděl e-mailem: „Díky za práci a přání; totéž samozřejmě přeji i já Vám. Díky. B.L.“ (Barbora). Příjem tím potvrzený, hodnocení zatím není.

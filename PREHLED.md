@@ -21,7 +21,7 @@
 | **6. 1., 13. 1. nebo 27. 1., 23:59** | **úvaha o tisku** 7–10 NS + **recenze** 3–4 NS, jeden soubor, Moodle | JTB036 | ✅ hotovo 10. 11.: složený soubor zformátovaný, prohlášení vyplněné, rozsah v limitu; blok 27. 11. nic nezměnil |
 | **10. 1., 24:00** | **komparativní studie**, 10–15 NS včetně aparátu, Moodle2 | JTB035 | ✅✅ **ODEVZDÁNO 15. 12. 2026** (Moodle2, PDF v `odevzdano/`) |
 | **10. 1., 24:00** | **malá seminární práce**, Moodle2 | JTB034 | ✅✅ **ODEVZDÁNO 3. 12. 2026** (Moodle 2, PDF v `odevzdano/`) |
-| **10. 1.** | **seminární práce**, 15 NS s poznámkovým aparátem | JTB039 | ✅ hotová 10. 11. (Google Doc ve složce „hotové práce“, 18,2 NS, 78 pozn.); neodevzdáno; Barbora 4. 12.: pošle zvlášť (ne s interpretacemi); ✅ HOTOVÁ 9. 12., PDF v `odevzdano/`; ✅✅ **ODESLÁNO 21. 12. 2026** mailem Literovi ze školní adresy (ověřila Barbora 22. 12.); odpověď zatím není |
+| **10. 1.** | **seminární práce**, 15 NS s poznámkovým aparátem | JTB039 | ✅ hotová 10. 11. (Google Doc ve složce „hotové práce“, 18,2 NS, 78 pozn.); neodevzdáno; Barbora 4. 12.: pošle zvlášť (ne s interpretacemi); ✅ HOTOVÁ 9. 12., PDF v `odevzdano/`; ✅✅ **ODESLÁNO 21. 12. 2026** mailem Literovi ze školní adresy (ověřila Barbora 22. 12.); Litera e-mailem potvrdil: „Díky za práci a přání; totéž samozřejmě přeji i já Vám. Díky. B.L.“ |
 | **15. 1., 17:00** | **test**, Moodle 2 | JTB041 | bez zápisu v SIS, test se objeví v Moodle 2 (Szobi přes spolužačku, 15. 12.) |
 | **pá 8. 1. 2027** | **test** | JTB039 | ✅ zapsáno v SIS (Barbora 15. 12.); čas neuveden. Forma podle Barbory: Litera pošle mailem pár otázek s výběrem odpovědí a pár otevřených, odpovědi se mu vrací jako Google Doc. Úspěšný test je podmínkou zkoušky. |
 | **17. 2.** | opravný termín, jen po F | JTB036 | |
@@ -58,7 +58,7 @@ Všech pět předmětů má v SIS „Zk". **Samostatná zkouška mimo to, co je 
 - **JTB034 recenze a malá seminárka:** ✅ odevzdáno 3. 12. 2026. JTB034 tím uzavřený (čeká se na hodnocení; Kubát opravuje v půlce ledna, podle Barbory 22. 12.).
 - **JTB039 interpretace 1 a 2:** ✅ odeslány 4. 12.
 - **JTB036:** ✅ hotovo, odevzdat 6. 1. / 13. 1. / 27. 1.
-- **JTB039 seminární práce:** ✅ hotová 9. 12., PDF hotové, ✅ odeslána Literovi 21. 12. 2026 (Barbora ověřila 22. 12.); odpověď zatím není.
+- **JTB039 seminární práce:** ✅ hotová 9. 12., PDF hotové, ✅ odeslána Literovi 21. 12. 2026 (Barbora ověřila 22. 12.); Litera potvrdil příjem e-mailem.
 - **JTB035 komparativní studie:** ✅ připravená 15. 12. (14,98 NS vč. aparátu, 37 pozn., vývoj tisku 231 uzavřen k 10. 12., prohlášení odsouhlaseno Barborou); ✅✅ **ODEVZDÁNO 15. 12. 2026** (Moodle2, podle Barbory; PDF v `odevzdano/`)
 - **Admin:** ✅ JTB039: zapsána na test Litery 8. 1. 2027 (Barbora 15. 12.).
 - **Admin (JTB041 test):** ✅ zápis v SIS není potřeba. Szobi podle spolužačky (sděleno Barboře 15. 12.) termín v SIS vypisovat nebude, test prostě dá do Moodle 2; 15. 1. 2027 v 17:00 (souhlasí s kartou SIS).
