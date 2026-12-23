@@ -97,5 +97,6 @@ Prezentace = jen videozáznam bloku 16. 10. (Barbora, 18. 12.).
 U testu platí i obecné znalosti, ne jen reader nebo přednáška. Pravidlo „jen z pramene“ je pro písemné práce, ne pro test. Claude při zkoušení hodnotí věcnou správnost; reader cituje jen jako doplněk.
 
 ## Log
+- 23. 12.: okruh A vyzkoušen (Claude): výběrové 3/3, otevřené Marshallův plán, instituce, dekolonizace, lidové demokracie dobře; OSN v Koreji napůl (rozdělení 1945 = USA a SSSR, ne OSN; volby 1948 jen na jihu; bojkot SSSR v RB 1950). Barbora si pouští videozáznam přednášky. Další: okruh B.
 - 18. 12.: přehledy okruhů A–F vytvořeny (Claude, ze všech 12 textů readeru; čeština OCR), namátkově ověřeny čtyři údaje. Návrh rozvrhu.
 - 18. 12.: soubor založen, kontrolní otázky přepsány z karty SIS (Claude). Heslo do Moodlu z karty se nepřepisuje.
